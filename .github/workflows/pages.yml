@@ -24,13 +24,14 @@ jobs:
           node-version: 22
       - name: Build the static site
         env:
-          PAGES_BASE: /${{ github.event.repository.name }}/
+          PAGES_BASE: /
         run: |
           node scripts/export-ballot.mjs
           npm install --prefix web
           npm run build --prefix web
           cp -a media web/dist/media
           cp web/dist/index.html web/dist/404.html
+          if [ -f CNAME ]; then cp CNAME web/dist/CNAME; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: web/dist
