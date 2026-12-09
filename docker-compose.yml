@@ -1,0 +1,17 @@
+# The site reads data/ and media/ from this machine and serves them as files.
+# It answers on localhost and on this machine's Tailscale address.
+
+services:
+  web:
+    build: .
+    environment:
+      DATA_DIR: /app/data
+      MEDIA_DIR: /app/media
+      PUBLIC_DIR: /app/server/public
+      PORT: 80
+    volumes:
+      - ./data:/app/data:ro
+      - ./media:/app/media:ro
+    ports:
+      - "127.0.0.1:8080:80"
+      - "100.84.74.20:8080:80"

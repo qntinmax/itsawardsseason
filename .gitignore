@@ -1,0 +1,10 @@
+node_modules/
+web/node_modules/
+server/node_modules/
+web/dist/
+server/public/
+media/*
+!media/.gitkeep
+data/catalog.json
+data/ingest-report.json
+.env

@@ -1,0 +1,507 @@
+{
+  "awards": [
+    {
+      "id": "oscars",
+      "name": "Academy Awards",
+      "shortName": "Oscars",
+      "edition": "99th",
+      "nominationsOn": "2027-01-21",
+      "ceremonyOn": "2027-03-14",
+      "nominationsStatus": "upcoming",
+      "categories": []
+    },
+    {
+      "id": "golden-globes",
+      "name": "Golden Globes",
+      "shortName": "Globes",
+      "edition": "84th",
+      "nominationsOn": "2026-12-07",
+      "ceremonyOn": "2027-01-10",
+      "nominationsStatus": "announced",
+      "categories": [
+        {
+          "id": "gg-picture-drama",
+          "name": "Best Motion Picture – Drama",
+          "isPicture": true,
+          "nominations": [
+            { "film": "All of a Sudden" },
+            { "film": "Club Kid" },
+            { "film": "Fjord" },
+            { "film": "La Bola Negra" },
+            { "film": "The Odyssey" },
+            { "film": "Possible Love" }
+          ]
+        },
+        {
+          "id": "gg-picture-comedy",
+          "name": "Best Motion Picture – Musical or Comedy",
+          "isPicture": true,
+          "nominations": [
+            { "film": "The Debut" },
+            { "film": "I Play Rocky" },
+            { "film": "The Invite" },
+            { "film": "Obsession" },
+            { "film": "Project Hail Mary" },
+            { "film": "Wild Horse Nine" }
+          ]
+        },
+        {
+          "id": "gg-picture-animated",
+          "name": "Best Motion Picture – Animated",
+          "isPicture": true,
+          "nominations": [
+            { "film": "Coyote vs. Acme" },
+            { "film": "Iron Boy" },
+            { "film": "Ray Gunn" },
+            { "film": "Tangles" },
+            { "film": "Toy Story 5" },
+            { "film": "Wildwood" }
+          ]
+        },
+        {
+          "id": "gg-box-office",
+          "name": "Cinematic and Box Office Achievement",
+          "isPicture": false,
+          "nominations": [
+            { "film": "Backrooms" },
+            { "film": "Godzilla Minus Zero" },
+            { "film": "Michael" },
+            { "film": "Obsession" },
+            { "film": "The Odyssey" },
+            { "film": "Spider-Man: Brand New Day" },
+            { "film": "Toy Story 5" },
+            { "film": "You Can See Everything" }
+          ]
+        },
+        {
+          "id": "gg-picture-international",
+          "name": "Best Motion Picture – Non-English Language",
+          "isPicture": true,
+          "nominations": [
+            { "film": "All of a Sudden" },
+            { "film": "Fatherland" },
+            { "film": "Fjord" },
+            { "film": "La Bola Negra" },
+            { "film": "Minotaur" },
+            { "film": "Possible Love" }
+          ]
+        },
+        {
+          "id": "gg-actress-drama",
+          "name": "Best Female Actor in a Motion Picture – Drama",
+          "nominations": [
+            { "film": "Disclosure Day", "people": ["Emily Blunt"] },
+            { "film": "Possible Love", "people": ["Jeon Do-yeon"] },
+            { "film": "All of a Sudden", "people": ["Virginie Efira"] },
+            { "film": "Rose", "people": ["Sandra Hüller"] },
+            { "film": "Fjord", "people": ["Renate Reinsve"] },
+            { "film": "Gentle Monster", "people": ["Léa Seydoux"] }
+          ]
+        },
+        {
+          "id": "gg-actor-drama",
+          "name": "Best Male Actor in a Motion Picture – Drama",
+          "nominations": [
+            { "film": "The Odyssey", "people": ["Matt Damon"] },
+            { "film": "Behemoth!", "people": ["Pedro Pascal"] },
+            { "film": "Primetime", "people": ["Robert Pattinson"] },
+            { "film": "Elsinore", "people": ["Andrew Scott"] },
+            { "film": "Fjord", "people": ["Sebastian Stan"] },
+            { "film": "The Only Living Pickpocket in New York", "people": ["John Turturro"] }
+          ]
+        },
+        {
+          "id": "gg-actress-comedy",
+          "name": "Best Female Actor in a Motion Picture – Musical or Comedy",
+          "nominations": [
+            { "film": "Wicker", "people": ["Olivia Colman"] },
+            { "film": "Teenage Sex and Death at Camp Miasma", "people": ["Hannah Einbinder"] },
+            { "film": "The Debut", "people": ["Julianne Moore"] },
+            { "film": "Obsession", "people": ["Inde Navarrette"] },
+            { "film": "The Invite", "people": ["Olivia Wilde"] },
+            { "film": "The Drama", "people": ["Zendaya"] }
+          ]
+        },
+        {
+          "id": "gg-actor-comedy",
+          "name": "Best Male Actor in a Motion Picture – Musical or Comedy",
+          "nominations": [
+            { "film": "Artificial", "people": ["Yura Borisov"] },
+            { "film": "Digger", "people": ["Tom Cruise"] },
+            { "film": "Project Hail Mary", "people": ["Ryan Gosling"] },
+            { "film": "I Play Rocky", "people": ["Anthony Ippolito"] },
+            { "film": "Wild Horse Nine", "people": ["John Malkovich"] },
+            { "film": "The Invite", "people": ["Seth Rogen"] }
+          ]
+        },
+        {
+          "id": "gg-supporting-actress",
+          "name": "Best Female Actor in a Supporting Role in Any Motion Picture",
+          "nominations": [
+            { "film": "The Invite", "people": ["Penélope Cruz"] },
+            { "film": "The Odyssey", "people": ["Anne Hathaway"] },
+            { "film": "Fatherland", "people": ["Sandra Hüller"] },
+            { "film": "The Odyssey", "people": ["Samantha Morton"] },
+            { "film": "Tender Loving Care", "people": ["Kate O'Flynn"] },
+            { "film": "All of a Sudden", "people": ["Tao Okamoto"] }
+          ]
+        },
+        {
+          "id": "gg-supporting-actor",
+          "name": "Best Male Actor in a Supporting Role in Any Motion Picture",
+          "nominations": [
+            { "film": "Artificial", "people": ["Andrew Garfield"] },
+            { "film": "The Debut", "people": ["Paul Giamatti"] },
+            { "film": "La Bola Negra", "people": ["Guitarricadelafuente"] },
+            { "film": "The Odyssey", "people": ["John Leguizamo"] },
+            { "film": "The Invite", "people": ["Edward Norton"] },
+            { "film": "Wild Horse Nine", "people": ["Sam Rockwell"] }
+          ]
+        },
+        {
+          "id": "gg-director",
+          "name": "Best Director – Motion Picture",
+          "nominations": [
+            { "film": "La Bola Negra", "people": ["Javier Calvo", "Javier Ambrossi"] },
+            { "film": "The Debut", "people": ["Jesse Eisenberg"] },
+            { "film": "Digger", "people": ["Alejandro G. Iñárritu"] },
+            { "film": "Wild Horse Nine", "people": ["Martin McDonagh"] },
+            { "film": "The Odyssey", "people": ["Christopher Nolan"] },
+            { "film": "The Invite", "people": ["Olivia Wilde"] }
+          ]
+        },
+        {
+          "id": "gg-screenplay",
+          "name": "Best Screenplay – Motion Picture",
+          "nominations": [
+            { "film": "La Bola Negra", "people": ["Javier Calvo", "Javier Ambrossi", "Alberto Conejero"] },
+            { "film": "Possible Love", "people": ["Lee Chang-dong", "Oh Jung-mi"] },
+            { "film": "The Debut", "people": ["Jesse Eisenberg"] },
+            { "film": "All of a Sudden", "people": ["Ryusuke Hamaguchi"] },
+            { "film": "The Invite", "people": ["Will McCormack", "Rashida Jones"] },
+            { "film": "Wild Horse Nine", "people": ["Martin McDonagh"] }
+          ]
+        },
+        {
+          "id": "gg-score",
+          "name": "Best Original Score – Motion Picture",
+          "nominations": [
+            { "film": "Artificial", "people": ["Damon Albarn"] },
+            { "film": "Behemoth!", "detail": "The Behemoth! Collective" },
+            { "film": "The Odyssey", "people": ["Ludwig Göransson"] },
+            { "film": "Project Hail Mary", "people": ["Daniel Pemberton"] },
+            { "film": "La Bola Negra", "people": ["Raül Refree"] },
+            { "film": "Dune: Part Three", "people": ["Hans Zimmer"] }
+          ]
+        },
+        {
+          "id": "gg-song",
+          "name": "Best Original Song – Motion Picture",
+          "nominations": [
+            { "film": "Toy Story 5", "detail": "I Knew It, I Knew You", "people": ["Taylor Swift", "Jack Antonoff"] },
+            { "film": "La Bola Negra", "detail": "La Nieve", "people": ["Guitarricadelafuente", "Raül Refree"] },
+            { "film": "Wildwood", "detail": "The Better Part of Bravery", "people": ["Colin Meloy"] },
+            { "film": "The Debut", "detail": "This City May Have Chewed Me Up (But It Hasn't Spit Me Out)", "people": ["Jesse Eisenberg"] },
+            { "film": "The Odyssey", "detail": "When I'm Home", "people": ["James Blake", "Ludwig Göransson", "Travis Scott", "Christopher Nolan"] },
+            { "film": "Behemoth!", "detail": "Your God Is Sleeping", "people": ["Lukas Frank"] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "critics-choice",
+      "name": "Critics Choice Awards",
+      "shortName": "Critics Choice",
+      "edition": "32nd",
+      "nominationsOn": "2026-12-04",
+      "ceremonyOn": "2027-01-03",
+      "nominationsStatus": "announced",
+      "categories": [
+        {
+          "id": "cc-picture",
+          "name": "Best Picture",
+          "isPicture": true,
+          "nominations": [
+            { "film": "Dune: Part Three" },
+            { "film": "Elsinore" },
+            { "film": "I Play Rocky" },
+            { "film": "The Invite" },
+            { "film": "La Bola Negra" },
+            { "film": "The Odyssey" },
+            { "film": "Possible Love" },
+            { "film": "Project Hail Mary" },
+            { "film": "Wild Horse Nine" },
+            { "film": "You Can See Everything" }
+          ]
+        },
+        {
+          "id": "cc-actor",
+          "name": "Best Actor",
+          "nominations": [
+            { "film": "The Odyssey", "people": ["Matt Damon"] },
+            { "film": "Project Hail Mary", "people": ["Ryan Gosling"] },
+            { "film": "I Play Rocky", "people": ["Anthony Ippolito"] },
+            { "film": "Wild Horse Nine", "people": ["John Malkovich"] },
+            { "film": "Elsinore", "people": ["Andrew Scott"] },
+            { "film": "The Only Living Pickpocket in New York", "people": ["John Turturro"] }
+          ]
+        },
+        {
+          "id": "cc-actress",
+          "name": "Best Actress",
+          "nominations": [
+            { "film": "Disclosure Day", "people": ["Emily Blunt"] },
+            { "film": "Rose", "people": ["Sandra Hüller"] },
+            { "film": "Possible Love", "people": ["Jeon Do-yeon"] },
+            { "film": "The Debut", "people": ["Julianne Moore"] },
+            { "film": "Obsession", "people": ["Inde Navarrette"] },
+            { "film": "The Invite", "people": ["Olivia Wilde"] }
+          ]
+        },
+        {
+          "id": "cc-supporting-actor",
+          "name": "Best Supporting Actor",
+          "nominations": [
+            { "film": "Artificial", "people": ["Andrew Garfield"] },
+            { "film": "The Debut", "people": ["Paul Giamatti"] },
+            { "film": "La Bola Negra", "people": ["Guitarricadelafuente"] },
+            { "film": "The Odyssey", "people": ["John Leguizamo"] },
+            { "film": "The Odyssey", "people": ["Robert Pattinson"] },
+            { "film": "Wild Horse Nine", "people": ["Sam Rockwell"] }
+          ]
+        },
+        {
+          "id": "cc-supporting-actress",
+          "name": "Best Supporting Actress",
+          "nominations": [
+            { "film": "The Invite", "people": ["Penélope Cruz"] },
+            { "film": "The Odyssey", "people": ["Anne Hathaway"] },
+            { "film": "The Odyssey", "people": ["Samantha Morton"] },
+            { "film": "All of a Sudden", "people": ["Tao Okamoto"] },
+            { "film": "Mouse", "people": ["Sophie Okonedo"] },
+            { "film": "You Can See Everything", "people": ["Amanda Seyfried"] }
+          ]
+        },
+        {
+          "id": "cc-young",
+          "name": "Best Young Actor / Actress",
+          "nominations": [
+            { "film": "Club Kid", "people": ["Reggie Absolom"] },
+            { "film": "Fjord", "people": ["Vanessa Ceban"] },
+            { "film": "Mouse", "people": ["Katherine Mallen Kupferer"] },
+            { "film": "Josephine", "people": ["Mason Reeves"] },
+            { "film": "Behemoth!", "people": ["Alexa Swinton"] },
+            { "film": "Michael", "people": ["Juliano Valdi"] }
+          ]
+        },
+        {
+          "id": "cc-director",
+          "name": "Best Director",
+          "nominations": [
+            { "film": "La Bola Negra", "people": ["Javier Calvo", "Javier Ambrossi"] },
+            { "film": "You Can See Everything", "people": ["Nathan Fielder", "Lance Oppenheim"] },
+            { "film": "Wild Horse Nine", "people": ["Martin McDonagh"] },
+            { "film": "The Odyssey", "people": ["Christopher Nolan"] },
+            { "film": "Dune: Part Three", "people": ["Denis Villeneuve"] },
+            { "film": "The Invite", "people": ["Olivia Wilde"] }
+          ]
+        },
+        {
+          "id": "cc-original-screenplay",
+          "name": "Best Original Screenplay",
+          "nominations": [
+            { "film": "Obsession", "people": ["Curry Barker"] },
+            { "film": "The Debut", "people": ["Jesse Eisenberg"] },
+            { "film": "Club Kid", "people": ["Jordan Firstman"] },
+            { "film": "I Play Rocky", "people": ["Peter Gamble"] },
+            { "film": "Wild Horse Nine", "people": ["Martin McDonagh"] },
+            { "film": "Artificial", "people": ["Simon Rich"] }
+          ]
+        },
+        {
+          "id": "cc-adapted-screenplay",
+          "name": "Best Adapted Screenplay",
+          "nominations": [
+            { "film": "La Bola Negra", "people": ["Javier Calvo", "Javier Ambrossi", "Alberto Conejero"] },
+            { "film": "Project Hail Mary", "people": ["Drew Goddard"] },
+            { "film": "All of a Sudden", "people": ["Ryusuke Hamaguchi", "Léa Le Dimna"] },
+            { "film": "The Invite", "people": ["Will McCormack", "Rashida Jones"] },
+            { "film": "The Odyssey", "people": ["Christopher Nolan"] },
+            { "film": "Dune: Part Three", "people": ["Denis Villeneuve", "Brian K. Vaughan"] }
+          ]
+        },
+        {
+          "id": "cc-casting",
+          "name": "Best Casting and Ensemble",
+          "nominations": [
+            { "film": "Being Heumann", "people": ["Bernard Telsey", "Adam Caldwell"] },
+            { "film": "Club Kid", "people": ["Carmen Cuba"] },
+            { "film": "I Play Rocky", "people": ["Rick Montgomery"] },
+            { "film": "La Bola Negra", "people": ["Eva Leira", "Yolanda Serrano"] },
+            { "film": "The Odyssey", "people": ["John Papsidera"] },
+            { "film": "Wild Horse Nine", "people": ["Sarah Halley Finn"] }
+          ]
+        },
+        {
+          "id": "cc-cinematography",
+          "name": "Best Cinematography",
+          "nominations": [
+            { "film": "Digger", "people": ["Emmanuel Lubezki"] },
+            { "film": "Dune: Part Three", "people": ["Linus Sandgren"] },
+            { "film": "La Bola Negra", "people": ["Gris Jordana"] },
+            { "film": "The Odyssey", "people": ["Hoyte van Hoytema"] },
+            { "film": "Project Hail Mary", "people": ["Greig Fraser"] },
+            { "film": "Wildwood", "people": ["Caleb Deschanel"] }
+          ]
+        },
+        {
+          "id": "cc-production-design",
+          "name": "Best Production Design",
+          "nominations": [
+            { "film": "Backrooms", "people": ["Danny Vermette", "Trevor Johnston"] },
+            { "film": "Digger", "people": ["Dennis Gassner", "Richard L. Johnson", "Anna Pinnock"] },
+            { "film": "Dune: Part Three", "people": ["Patrice Vermette", "Shane Vieau"] },
+            { "film": "The Odyssey", "people": ["Ruth De Jong", "Larry Dias"] },
+            { "film": "Project Hail Mary", "people": ["Charles Wood", "John Bush"] },
+            { "film": "Wildwood", "people": ["Nelson Lowry", "Nick Mariana", "Nikki Woolsey"] }
+          ]
+        },
+        {
+          "id": "cc-editing",
+          "name": "Best Editing",
+          "nominations": [
+            { "film": "Dune: Part Three", "people": ["Joe Walker"] },
+            { "film": "La Bola Negra", "people": ["Alberto Gutiérrez"] },
+            { "film": "Obsession", "people": ["Curry Barker"] },
+            { "film": "The Odyssey", "people": ["Jennifer Lame"] },
+            { "film": "Project Hail Mary", "people": ["Joel Negron"] },
+            { "film": "You Can See Everything", "people": ["Adam Locke-Norton"] }
+          ]
+        },
+        {
+          "id": "cc-costume",
+          "name": "Best Costume Design",
+          "nominations": [
+            { "film": "Dune: Part Three", "people": ["Jacqueline West"] },
+            { "film": "I Love Boosters", "people": ["Shirley Kurata"] },
+            { "film": "La Bola Negra", "people": ["Ana López Cobos"] },
+            { "film": "The Odyssey", "people": ["Ellen Mirojnick"] },
+            { "film": "Wicker", "people": ["András Dániel Tóth", "Attila Godena-Juhász"] },
+            { "film": "Wuthering Heights", "people": ["Jacqueline Durran"] }
+          ]
+        },
+        {
+          "id": "cc-hair-makeup",
+          "name": "Best Hair and Makeup",
+          "nominations": [
+            { "film": "28 Years Later: The Bone Temple", "people": ["Flora Moody", "John Nolan"] },
+            { "film": "Digger", "people": ["Kazu Hiro", "Alessandro Bertolazzi"] },
+            { "film": "Dune: Part Three", "people": ["Heike Merker", "Love Larson", "Eva von Bahr"] },
+            { "film": "Michael", "people": ["Bill Corso", "Carla Joi Farmer", "Christien Tinsley"] },
+            { "film": "The Odyssey", "people": ["Luisa Abel", "Gloria Casny", "Conor O'Sullivan", "Rox Hodenfield"] },
+            { "film": "Wicker", "people": ["Joe Dunckley", "Sarah Rubano"] }
+          ]
+        },
+        {
+          "id": "cc-vfx",
+          "name": "Best Visual Effects",
+          "nominations": [
+            { "film": "Coyote vs. Acme", "detail": "Visual Effects Team" },
+            { "film": "Dune: Part Three", "people": ["Paul Lambert", "Mag Sarnowska", "Eric Barba", "Gerd Nefzer"] },
+            { "film": "Godzilla Minus Zero", "people": ["Takayuki Ueki", "Eisin Okubo", "Takashi Yamazaki", "Tatsuji Nojima"] },
+            { "film": "The Odyssey", "people": ["Andrew Jackson", "Andrew Lockley", "Giacomo Mineo", "Scott R. Fisher"] },
+            { "film": "Project Hail Mary", "people": ["Paul Lambert", "Mag Sarnowska", "Neal Scanlan", "Chris Corbould"] },
+            { "film": "Wildwood", "people": ["Steve Emerson", "Guy Williams", "Benoit Dubuc", "Oliver Jones"] }
+          ]
+        },
+        {
+          "id": "cc-stunt",
+          "name": "Best Stunt Design",
+          "nominations": [
+            { "film": "Dune: Part Three", "people": ["Lee Morrison", "Roger Yuan"] },
+            { "film": "The Furious", "people": ["Kensuke Sonomura"] },
+            { "film": "The Further Mis-Adventures of Cliff Booth", "people": ["Dave Macomber"] },
+            { "film": "Godzilla Minus Zero", "detail": "Stunt Design Team" },
+            { "film": "The Odyssey", "people": ["George Cottle", "Colin Follenweider", "Marlow Warrington-Mattei"] },
+            { "film": "Spider-Man: Brand New Day", "people": ["Christopher Clark Cowan", "Marlow Warrington-Mattei", "Leonard Woodcock", "Peng Zhang"] }
+          ]
+        },
+        {
+          "id": "cc-animated",
+          "name": "Best Animated Feature",
+          "isPicture": true,
+          "nominations": [
+            { "film": "Coyote vs. Acme" },
+            { "film": "Hoppers" },
+            { "film": "Ray Gunn" },
+            { "film": "Tangles" },
+            { "film": "Toy Story 5" },
+            { "film": "Wildwood" }
+          ]
+        },
+        {
+          "id": "cc-comedy",
+          "name": "Best Comedy",
+          "isPicture": true,
+          "nominations": [
+            { "film": "Club Kid" },
+            { "film": "Coyote vs. Acme" },
+            { "film": "The Debut" },
+            { "film": "The Invite" },
+            { "film": "The Sheep Detectives" },
+            { "film": "Wild Horse Nine" }
+          ]
+        },
+        {
+          "id": "cc-foreign",
+          "name": "Best Foreign Language Film",
+          "isPicture": true,
+          "nominations": [
+            { "film": "All of a Sudden" },
+            { "film": "Fatherland" },
+            { "film": "Fjord" },
+            { "film": "La Bola Negra" },
+            { "film": "Minotaur" },
+            { "film": "Possible Love" }
+          ]
+        },
+        {
+          "id": "cc-song",
+          "name": "Best Song",
+          "nominations": [
+            { "film": "Behemoth!", "detail": "Your God Is Sleeping", "people": ["Lukas Frank"] },
+            { "film": "The Debut", "detail": "This City May Have Chewed Me Up (But It Hasn't Spit Me Out)", "people": ["Jesse Eisenberg"] },
+            { "film": "La Bola Negra", "detail": "La Nieve", "people": ["Guitarricadelafuente", "Raül Refree"] },
+            { "film": "The Odyssey", "detail": "When I'm Home", "people": ["Christopher Nolan", "James Blake", "Ludwig Göransson", "Travis Scott"] },
+            { "film": "Power Ballad", "detail": "How to Write a Song Without You", "people": ["Gary Clark", "John Carney"] },
+            { "film": "Toy Story 5", "detail": "I Knew It, I Knew You", "people": ["Taylor Swift", "Jack Antonoff"] }
+          ]
+        },
+        {
+          "id": "cc-score",
+          "name": "Best Score",
+          "nominations": [
+            { "film": "Behemoth!", "people": ["Michael Abels", "Emily Bear", "Lukas Frank", "Michael Giacchino", "James Newton Howard", "Henry Jackman", "Nami Melumad", "Brandon Roberts", "Alan Silvestri"] },
+            { "film": "Godzilla Minus Zero", "people": ["Naoki Sato"] },
+            { "film": "La Bola Negra", "people": ["Raül Refree"] },
+            { "film": "The Odyssey", "people": ["Ludwig Göransson"] },
+            { "film": "Project Hail Mary", "people": ["Daniel Pemberton"] },
+            { "film": "You Can See Everything", "people": ["Ari Balouzian"] }
+          ]
+        },
+        {
+          "id": "cc-sound",
+          "name": "Best Sound",
+          "nominations": [
+            { "film": "Behemoth!", "people": ["David Acord", "Margit Pfeiffer", "Chris Scarabosio", "Steven A. Morrow", "John Finklea", "Dennis Sands"] },
+            { "film": "Dune: Part Three", "people": ["Gareth John", "Richard King", "Ron Bartlett", "Doug Hemphill", "Clint Bennett"] },
+            { "film": "Godzilla Minus Zero", "people": ["Natsuko Inoue", "Hisafumi Takeuchi"] },
+            { "film": "The Odyssey", "people": ["Willie Burton", "Craig Henighan", "Gary A. Rizzo", "Kevin O'Connell"] },
+            { "film": "Project Hail Mary", "people": ["Erik Aadahl", "Ethan Van der Ryn", "Michael Semanick", "Juan Peralta", "Stuart Wilson"] },
+            { "film": "Tuner", "people": ["Johnnie Burn"] }
+          ]
+        }
+      ]
+    }
+  ]
+}
