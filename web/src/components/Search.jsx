@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { publicPath } from "../api.js";
 import { loadBallot, searchBallot } from "../ballot.js";
 import { Poster } from "./Poster.jsx";
 
@@ -110,7 +111,7 @@ export function Search() {
 function Face({ src, name }) {
   const [failed, setFailed] = useState(false);
   if (src && !failed) {
-    return <img className="face" src={src} alt="" onError={() => setFailed(true)} />;
+    return <img className="face" src={publicPath(src)} alt="" onError={() => setFailed(true)} />;
   }
   return (
     <span className="face monogram" aria-hidden="true">

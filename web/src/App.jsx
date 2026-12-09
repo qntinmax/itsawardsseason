@@ -1,4 +1,5 @@
 import { Link, Route, Routes } from "react-router-dom";
+import { publicPath } from "./api.js";
 import { Search } from "./components/Search.jsx";
 import { Home } from "./pages/Home.jsx";
 import { Movie } from "./pages/Movie.jsx";
@@ -29,7 +30,7 @@ export function App() {
       <footer>
         <p>Seen marks stay in this browser.</p>
         <a className="tmdb-credit" href="https://www.themoviedb.org/" target="_blank" rel="noreferrer">
-          <img src="/tmdb.svg" alt="The Movie Database" />
+          <img src={publicPath("tmdb.svg")} alt="The Movie Database" />
           <span>This product uses the TMDB API but is not endorsed or certified by TMDB.</span>
         </a>
       </footer>

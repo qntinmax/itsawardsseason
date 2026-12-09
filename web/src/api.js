@@ -1,3 +1,8 @@
+export function publicPath(value) {
+  if (!value || /^(https?:|data:)/.test(value)) return value || "";
+  return `${import.meta.env.BASE_URL}${String(value).replace(/^\//, "")}`;
+}
+
 export async function getJson(path, signal) {
   const response = await fetch(path, { signal });
   if (!response.ok) {

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
+import { publicPath } from "../api.js";
 import { loadPerson } from "../ballot.js";
 import { BackLink } from "../components/BackLink.jsx";
 import { Occurrences, Totals } from "./Movie.jsx";
@@ -37,7 +38,7 @@ export function Person() {
       <BackLink />
       <div className="entity">
         {person.photoPath && !photoFailed ? (
-          <img className="entity-photo" src={person.photoPath} alt="" onError={() => setPhotoFailed(true)} />
+          <img className="entity-photo" src={publicPath(person.photoPath)} alt="" onError={() => setPhotoFailed(true)} />
         ) : (
           <div className="entity-photo monogram" aria-hidden="true">
             {person.name.slice(0, 1)}

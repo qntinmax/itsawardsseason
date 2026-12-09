@@ -1,0 +1,1429 @@
+{
+  "films": {
+    "all-of-a-sudden": {
+      "tmdbId": 1476614,
+      "year": 2026,
+      "synopsis": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.7,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/all-of-a-sudden.jpg"
+    },
+    "club-kid": {
+      "tmdbId": 1585239,
+      "year": 2026,
+      "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 7.9,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/club-kid.jpg"
+    },
+    "fjord": {
+      "tmdbId": 1401459,
+      "year": 2026,
+      "synopsis": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.3,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/fjord.jpg"
+    },
+    "la-bola-negra": {
+      "tmdbId": 1422041,
+      "year": 2026,
+      "synopsis": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "rating": 7.8,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/la-bola-negra.jpg"
+    },
+    "the-odyssey": {
+      "tmdbId": 1368337,
+      "year": 2026,
+      "synopsis": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "rating": 8,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/the-odyssey.jpg"
+    },
+    "possible-love": {
+      "tmdbId": 1483525,
+      "year": 2026,
+      "synopsis": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.2,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/possible-love.jpg"
+    },
+    "the-debut": {
+      "tmdbId": 1391239,
+      "year": 2026,
+      "synopsis": "When Mona Friedman is cast in a big part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+      "genres": [
+        "Music",
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 7,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/the-debut.jpg"
+    },
+    "i-play-rocky": {
+      "tmdbId": 1286656,
+      "year": 2026,
+      "synopsis": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "rating": 8.2,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/i-play-rocky.jpg"
+    },
+    "the-invite": {
+      "tmdbId": 950028,
+      "year": 2026,
+      "synopsis": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "rating": 7.2,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/the-invite.jpg"
+    },
+    "obsession": {
+      "tmdbId": 1339713,
+      "year": 2026,
+      "synopsis": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "rating": 8.1,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/obsession.jpg"
+    },
+    "project-hail-mary": {
+      "tmdbId": 687163,
+      "year": 2026,
+      "synopsis": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "rating": 8.6,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/project-hail-mary.jpg"
+    },
+    "wild-horse-nine": {
+      "tmdbId": 891621,
+      "year": 2026,
+      "synopsis": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Thriller"
+      ],
+      "rating": 7.9,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/wild-horse-nine.jpg"
+    },
+    "coyote-vs-acme": {
+      "tmdbId": 1204680,
+      "year": 2026,
+      "synopsis": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
+      "genres": [
+        "Comedy",
+        "Adventure",
+        "Family",
+        "Animation"
+      ],
+      "rating": 8.1,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/coyote-vs-acme.jpg"
+    },
+    "iron-boy": {
+      "tmdbId": 947493,
+      "year": 2026,
+      "synopsis": "11-year-old Christophe tries to live up to his rigid and distant father on the family farm in rural France. But the young boy starts to lean over and collapse without warning — on the tractor, at school, at dinner... A doctor finds the solution: Christophe must wear an iron corset to keep himself upright. Forced to reinvent his life away from the farm, Christophe discovers a new passion for music, meets a new friend, and follows her into his first mischief.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Family"
+      ],
+      "rating": 8.1,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/iron-boy.jpg"
+    },
+    "ray-gunn": {
+      "tmdbId": 940009,
+      "year": 2026,
+      "synopsis": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
+      ],
+      "rating": 9.1,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/ray-gunn.jpg"
+    },
+    "tangles": {
+      "tmdbId": 1316999,
+      "year": 2026,
+      "synopsis": "A young woman is forced to return to the conservative small town where her bizarre family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter they need.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Comedy",
+        "History"
+      ],
+      "rating": 3,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/tangles.jpg"
+    },
+    "toy-story-5": {
+      "tmdbId": 1084244,
+      "year": 2026,
+      "synopsis": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
+      "genres": [
+        "Animation",
+        "Family",
+        "Comedy",
+        "Adventure"
+      ],
+      "rating": 8.2,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/toy-story-5.jpg"
+    },
+    "wildwood": {
+      "tmdbId": 791523,
+      "year": 2026,
+      "synopsis": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating": 8.4,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/wildwood.jpg"
+    },
+    "backrooms": {
+      "tmdbId": 1083381,
+      "year": 2026,
+      "synopsis": "A strange doorway appears in the basement of a furniture showroom.",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Science Fiction"
+      ],
+      "rating": 7,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/backrooms.jpg"
+    },
+    "godzilla-minus-zero": {
+      "tmdbId": 1381071,
+      "year": 2026,
+      "synopsis": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+      "genres": [
+        "Science Fiction",
+        "Horror",
+        "Action"
+      ],
+      "rating": 7.6,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/godzilla-minus-zero.jpg"
+    },
+    "michael": {
+      "tmdbId": 936075,
+      "year": 2026,
+      "synopsis": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
+      "genres": [
+        "Music",
+        "Drama"
+      ],
+      "rating": 8.6,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/michael.jpg"
+    },
+    "spider-man-brand-new-day": {
+      "tmdbId": 969681,
+      "year": 2026,
+      "synopsis": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 8.4,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/spider-man-brand-new-day.jpg"
+    },
+    "you-can-see-everything": {
+      "tmdbId": 1765072,
+      "year": 2026,
+      "synopsis": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 8.3,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/you-can-see-everything.jpg"
+    },
+    "fatherland": {
+      "tmdbId": 1437696,
+      "year": 2026,
+      "synopsis": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "rating": 7,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/fatherland.jpg"
+    },
+    "minotaur": {
+      "tmdbId": 848700,
+      "year": 2026,
+      "synopsis": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Thriller"
+      ],
+      "rating": 7.3,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/minotaur.jpg"
+    },
+    "disclosure-day": {
+      "tmdbId": 1275779,
+      "year": 2026,
+      "synopsis": "A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding.",
+      "genres": [
+        "Science Fiction",
+        "Thriller"
+      ],
+      "rating": 7.4,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/disclosure-day.jpg"
+    },
+    "rose": {
+      "tmdbId": 1176962,
+      "year": 2026,
+      "synopsis": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers’ suspicions about his identity grow and they force a reckoning.",
+      "genres": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "rating": 7.6,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/rose.jpg"
+    },
+    "gentle-monster": {
+      "tmdbId": 1473148,
+      "year": 2026,
+      "synopsis": "After relocating with her family to the countryside, a renowned pianist uncovers a life-shattering truth that forces her to confront the complexities of love, trust, and deception.",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "rating": 6.7,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/gentle-monster.jpg"
+    },
+    "behemoth": {
+      "tmdbId": 1452168,
+      "year": 2026,
+      "synopsis": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+      "genres": [
+        "Music",
+        "Drama"
+      ],
+      "rating": 7.3,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/behemoth.jpg"
+    },
+    "primetime": {
+      "tmdbId": 1375441,
+      "year": 2026,
+      "synopsis": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Crime"
+      ],
+      "rating": 6.7,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/primetime.jpg"
+    },
+    "elsinore": {
+      "tmdbId": 1599230,
+      "year": 2026,
+      "synopsis": "The true story of a gifted actor who faces his own mortality with courage, wit and grace, turning his greatest personal challenge into a source of strength and inspiration for those around him.",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 8,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/elsinore.jpg"
+    },
+    "the-only-living-pickpocket-in-new-york": {
+      "tmdbId": 1458099,
+      "year": 2026,
+      "synopsis": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "rating": 7.2,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/the-only-living-pickpocket-in-new-york.jpg"
+    },
+    "wicker": {
+      "tmdbId": 1195803,
+      "year": 2026,
+      "synopsis": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+      "genres": [
+        "Romance",
+        "Fantasy",
+        "Comedy"
+      ],
+      "rating": 7.6,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/wicker.jpg"
+    },
+    "teenage-sex-and-death-at-camp-miasma": {
+      "tmdbId": 1240889,
+      "year": 2026,
+      "synopsis": "An ambitious director sets out to revive a faded slasher franchise, but her meeting with the film’s reclusive original star spirals into a terrifying maze of obsession, fear, and blood-soaked delusion.",
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Romance"
+      ],
+      "rating": 6.1,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/teenage-sex-and-death-at-camp-miasma.jpg"
+    },
+    "the-drama": {
+      "tmdbId": 1325734,
+      "year": 2026,
+      "synopsis": "A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails.",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 6.9,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/the-drama.jpg"
+    },
+    "artificial": {
+      "tmdbId": 1492198,
+      "year": 2026,
+      "synopsis": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+      "genres": [
+        "History",
+        "Drama",
+        "Comedy"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/artificial.jpg"
+    },
+    "digger": {
+      "tmdbId": 1248832,
+      "year": 2026,
+      "synopsis": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Science Fiction"
+      ],
+      "rating": 7.5,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/digger.jpg"
+    },
+    "tender-loving-care": {
+      "tmdbId": 1370191,
+      "year": 2026,
+      "synopsis": "Amy, a government child protection worker, moves back with her upbeat best friend Rosie, a social services officer facing daily anger and resentment. Amy's aging parents worry about her happiness while dealing with their own crisis.",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 6,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/tender-loving-care.jpg"
+    },
+    "dune-part-three": {
+      "tmdbId": 1170608,
+      "year": 2026,
+      "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/dune-part-three.jpg"
+    },
+    "mouse": {
+      "tmdbId": 1241052,
+      "year": 2026,
+      "synopsis": "In 2002 Arkansas, Callie and Minnie’s friendship is suddenly upended the summer before their senior year of high school. Left rudderless without her best friend, Minnie forms a complicated bond with Callie’s mother.",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 6.3,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/mouse.jpg"
+    },
+    "josephine": {
+      "tmdbId": 1299329,
+      "year": 2026,
+      "synopsis": "After eight-year-old Josephine accidentally witnesses a brutal assault, she begins acting out violently to protect herself. This emotional trauma leads to conflicts between her parents as they search for justice and a way to feel safe again.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "rating": 8.6,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/josephine.jpg"
+    },
+    "being-heumann": {
+      "tmdbId": 1050981,
+      "year": 2026,
+      "synopsis": "Scrappy, defiant, and done being treated like a burden, Judy Heumann turns her outrage into a revolution. In 1977, she and more than 100 disability rights protestors send a very loud message: The system is broken—not us.",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "rating": 6.8,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/being-heumann.jpg"
+    },
+    "i-love-boosters": {
+      "tmdbId": 1227877,
+      "year": 2026,
+      "synopsis": "A group of shoplifters take aim at a cutthroat fashion maven by stealing from her stores and reselling them at a lower price — what they call 'fashion-forward philanthropy'.",
+      "genres": [
+        "Comedy",
+        "Science Fiction",
+        "Crime"
+      ],
+      "rating": 6.4,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/i-love-boosters.jpg"
+    },
+    "wuthering-heights": {
+      "tmdbId": 1316092,
+      "year": 2026,
+      "synopsis": "Tragedy strikes when Heathcliff falls in love with Catherine Earnshaw, a woman from a wealthy family in 18th-century England.",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "rating": 6.6,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/wuthering-heights.jpg"
+    },
+    "28-years-later-the-bone-temple": {
+      "tmdbId": 1272837,
+      "year": 2026,
+      "synopsis": "Dr. Kelson finds himself in a shocking new relationship - with consequences that could change the world as they know it - and Spike's encounter with Jimmy Crystal becomes a nightmare he can't escape.",
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "rating": 7.1,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/28-years-later-the-bone-temple.jpg"
+    },
+    "the-furious": {
+      "tmdbId": 1280738,
+      "year": 2026,
+      "synopsis": "When Wang Wei's daughter is abducted by a criminal organization and law enforcement declines to intervene due to corruption, Wei embarks on a solo mission to find her. His sole ally is Navin, a determined journalist whose wife has also mysteriously disappeared. Together, this improbable pair confronts the kidnappers in a fierce martial arts confrontation, driven by an intense desire for retribution.",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "rating": 8.2,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/the-furious.jpg"
+    },
+    "the-further-mis-adventures-of-cliff-booth": {
+      "tmdbId": 1457866,
+      "year": 2026,
+      "synopsis": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Comedy"
+      ],
+      "rating": 7.8,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/the-further-mis-adventures-of-cliff-booth.jpg"
+    },
+    "hoppers": {
+      "tmdbId": 1327819,
+      "year": 2026,
+      "synopsis": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy",
+        "Family",
+        "Science Fiction"
+      ],
+      "rating": 8.1,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/hoppers.jpg"
+    },
+    "the-sheep-detectives": {
+      "tmdbId": 1301421,
+      "year": 2026,
+      "synopsis": "George Hardy is a shepherd who reads detective novels to his beloved sheep every night, assuming they can't possibly understand. But when a mysterious incident disrupts life on the farm, the sheep realize they must become the detectives. As they follow the clues and investigate human suspects, they prove that even sheep can be brilliant crime-solvers.",
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Family"
+      ],
+      "rating": 7.9,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/the-sheep-detectives.jpg"
+    },
+    "power-ballad": {
+      "tmdbId": 1284016,
+      "year": 2026,
+      "synopsis": "When Rick, a past-his-prime wedding singer, meets fading boy-band star Danny during a gig, the two bond over music and a late-night jam session. But when Danny turns one of Rick’s songs into the hit that reignites his career, Rick sets out to reclaim the recognition he believes he deserves - even if it means risking everything he cares about.",
+      "genres": [
+        "Comedy",
+        "Music",
+        "Drama"
+      ],
+      "rating": 7.1,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/power-ballad.jpg"
+    },
+    "tuner": {
+      "tmdbId": 1340206,
+      "year": 2026,
+      "synopsis": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down.",
+      "genres": [
+        "Crime",
+        "Romance",
+        "Music"
+      ],
+      "rating": 7.5,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/tuner.jpg"
+    }
+  },
+  "persons": {
+    "emily-blunt": {
+      "tmdbId": 5081,
+      "photoPath": "/media/people/emily-blunt.jpg"
+    },
+    "jeon-do-yeon": {
+      "tmdbId": 20737,
+      "photoPath": "/media/people/jeon-do-yeon.jpg"
+    },
+    "virginie-efira": {
+      "tmdbId": 118178,
+      "photoPath": "/media/people/virginie-efira.jpg"
+    },
+    "sandra-huller": {
+      "tmdbId": 7152,
+      "photoPath": "/media/people/sandra-huller.jpg"
+    },
+    "renate-reinsve": {
+      "tmdbId": 1576786,
+      "photoPath": "/media/people/renate-reinsve.jpg"
+    },
+    "lea-seydoux": {
+      "tmdbId": 121529,
+      "photoPath": "/media/people/lea-seydoux.jpg"
+    },
+    "matt-damon": {
+      "tmdbId": 1892,
+      "photoPath": "/media/people/matt-damon.jpg"
+    },
+    "pedro-pascal": {
+      "tmdbId": 1253360,
+      "photoPath": "/media/people/pedro-pascal.jpg"
+    },
+    "robert-pattinson": {
+      "tmdbId": 11288,
+      "photoPath": "/media/people/robert-pattinson.jpg"
+    },
+    "andrew-scott": {
+      "tmdbId": 125660,
+      "photoPath": "/media/people/andrew-scott.jpg"
+    },
+    "sebastian-stan": {
+      "tmdbId": 60898,
+      "photoPath": "/media/people/sebastian-stan.jpg"
+    },
+    "john-turturro": {
+      "tmdbId": 1241,
+      "photoPath": "/media/people/john-turturro.jpg"
+    },
+    "olivia-colman": {
+      "tmdbId": 39187,
+      "photoPath": "/media/people/olivia-colman.jpg"
+    },
+    "hannah-einbinder": {
+      "tmdbId": 2559506,
+      "photoPath": "/media/people/hannah-einbinder.jpg"
+    },
+    "julianne-moore": {
+      "tmdbId": 1231,
+      "photoPath": "/media/people/julianne-moore.jpg"
+    },
+    "inde-navarrette": {
+      "tmdbId": 2638587,
+      "photoPath": "/media/people/inde-navarrette.jpg"
+    },
+    "olivia-wilde": {
+      "tmdbId": 59315,
+      "photoPath": "/media/people/olivia-wilde.jpg"
+    },
+    "zendaya": {
+      "tmdbId": 505710,
+      "photoPath": "/media/people/zendaya.jpg"
+    },
+    "yura-borisov": {
+      "tmdbId": 1266686,
+      "photoPath": "/media/people/yura-borisov.jpg"
+    },
+    "tom-cruise": {
+      "tmdbId": 500,
+      "photoPath": "/media/people/tom-cruise.jpg"
+    },
+    "ryan-gosling": {
+      "tmdbId": 30614,
+      "photoPath": "/media/people/ryan-gosling.jpg"
+    },
+    "anthony-ippolito": {
+      "tmdbId": 1496755,
+      "photoPath": "/media/people/anthony-ippolito.jpg"
+    },
+    "john-malkovich": {
+      "tmdbId": 6949,
+      "photoPath": "/media/people/john-malkovich.jpg"
+    },
+    "seth-rogen": {
+      "tmdbId": 19274,
+      "photoPath": "/media/people/seth-rogen.jpg"
+    },
+    "penelope-cruz": {
+      "tmdbId": 955,
+      "photoPath": "/media/people/penelope-cruz.jpg"
+    },
+    "anne-hathaway": {
+      "tmdbId": 1813,
+      "photoPath": "/media/people/anne-hathaway.jpg"
+    },
+    "samantha-morton": {
+      "tmdbId": 2206,
+      "photoPath": "/media/people/samantha-morton.jpg"
+    },
+    "kate-oflynn": {
+      "tmdbId": 65446,
+      "photoPath": "/media/people/kate-oflynn.jpg"
+    },
+    "tao-okamoto": {
+      "tmdbId": 1156024,
+      "photoPath": "/media/people/tao-okamoto.jpg"
+    },
+    "andrew-garfield": {
+      "tmdbId": 37625,
+      "photoPath": "/media/people/andrew-garfield.jpg"
+    },
+    "paul-giamatti": {
+      "tmdbId": 13242,
+      "photoPath": "/media/people/paul-giamatti.jpg"
+    },
+    "guitarricadelafuente": {
+      "tmdbId": 3153596,
+      "photoPath": "/media/people/guitarricadelafuente.jpg"
+    },
+    "john-leguizamo": {
+      "tmdbId": 5723,
+      "photoPath": "/media/people/john-leguizamo.jpg"
+    },
+    "edward-norton": {
+      "tmdbId": 819,
+      "photoPath": "/media/people/edward-norton.jpg"
+    },
+    "sam-rockwell": {
+      "tmdbId": 6807,
+      "photoPath": "/media/people/sam-rockwell.jpg"
+    },
+    "javier-calvo": {
+      "tmdbId": 1443615,
+      "photoPath": "/media/people/javier-calvo.jpg"
+    },
+    "javier-ambrossi": {
+      "tmdbId": 95606,
+      "photoPath": "/media/people/javier-ambrossi.jpg"
+    },
+    "jesse-eisenberg": {
+      "tmdbId": 44735,
+      "photoPath": "/media/people/jesse-eisenberg.jpg"
+    },
+    "alejandro-g-inarritu": {
+      "tmdbId": 223,
+      "photoPath": "/media/people/alejandro-g-inarritu.jpg"
+    },
+    "martin-mcdonagh": {
+      "tmdbId": 54472,
+      "photoPath": "/media/people/martin-mcdonagh.jpg"
+    },
+    "christopher-nolan": {
+      "tmdbId": 525,
+      "photoPath": "/media/people/christopher-nolan.jpg"
+    },
+    "alberto-conejero": {
+      "tmdbId": 3337887,
+      "photoPath": "/media/people/alberto-conejero.jpg"
+    },
+    "lee-chang-dong": {
+      "tmdbId": 96657,
+      "photoPath": "/media/people/lee-chang-dong.jpg"
+    },
+    "oh-jung-mi": {
+      "tmdbId": 1850953,
+      "photoPath": null
+    },
+    "ryusuke-hamaguchi": {
+      "tmdbId": 1487492,
+      "photoPath": "/media/people/ryusuke-hamaguchi.jpg"
+    },
+    "will-mccormack": {
+      "tmdbId": 78500,
+      "photoPath": "/media/people/will-mccormack.jpg"
+    },
+    "rashida-jones": {
+      "tmdbId": 80591,
+      "photoPath": "/media/people/rashida-jones.jpg"
+    },
+    "damon-albarn": {
+      "tmdbId": 64188,
+      "photoPath": "/media/people/damon-albarn.jpg"
+    },
+    "ludwig-goransson": {
+      "tmdbId": 928158,
+      "photoPath": "/media/people/ludwig-goransson.jpg"
+    },
+    "daniel-pemberton": {
+      "tmdbId": 582922,
+      "photoPath": "/media/people/daniel-pemberton.jpg"
+    },
+    "raul-refree": {
+      "tmdbId": 2271551,
+      "photoPath": "/media/people/raul-refree.jpg"
+    },
+    "hans-zimmer": {
+      "tmdbId": 947,
+      "photoPath": "/media/people/hans-zimmer.jpg"
+    },
+    "taylor-swift": {
+      "tmdbId": 212208,
+      "photoPath": "/media/people/taylor-swift.jpg"
+    },
+    "jack-antonoff": {
+      "tmdbId": 931162,
+      "photoPath": "/media/people/jack-antonoff.jpg"
+    },
+    "colin-meloy": {
+      "tmdbId": 1194157,
+      "photoPath": "/media/people/colin-meloy.jpg"
+    },
+    "james-blake": {
+      "tmdbId": 2356303,
+      "photoPath": "/media/people/james-blake.jpg"
+    },
+    "travis-scott": {
+      "tmdbId": 1978406,
+      "photoPath": "/media/people/travis-scott.jpg"
+    },
+    "lukas-frank": {
+      "tmdbId": 5632793,
+      "photoPath": "/media/people/lukas-frank.jpg"
+    },
+    "sophie-okonedo": {
+      "tmdbId": 2598,
+      "photoPath": "/media/people/sophie-okonedo.jpg"
+    },
+    "amanda-seyfried": {
+      "tmdbId": 71070,
+      "photoPath": "/media/people/amanda-seyfried.jpg"
+    },
+    "reggie-absolom": {
+      "tmdbId": 5171095,
+      "photoPath": "/media/people/reggie-absolom.jpg"
+    },
+    "vanessa-ceban": {
+      "tmdbId": 6194923,
+      "photoPath": null
+    },
+    "katherine-mallen-kupferer": {
+      "tmdbId": 4019845,
+      "photoPath": "/media/people/katherine-mallen-kupferer.jpg"
+    },
+    "mason-reeves": {
+      "tmdbId": 4823100,
+      "photoPath": "/media/people/mason-reeves.jpg"
+    },
+    "alexa-swinton": {
+      "tmdbId": 2380384,
+      "photoPath": "/media/people/alexa-swinton.jpg"
+    },
+    "juliano-valdi": {
+      "tmdbId": 4487890,
+      "photoPath": "/media/people/juliano-valdi.jpg"
+    },
+    "nathan-fielder": {
+      "tmdbId": 1212667,
+      "photoPath": "/media/people/nathan-fielder.jpg"
+    },
+    "lance-oppenheim": {
+      "tmdbId": 1405665,
+      "photoPath": "/media/people/lance-oppenheim.jpg"
+    },
+    "denis-villeneuve": {
+      "tmdbId": 137427,
+      "photoPath": "/media/people/denis-villeneuve.jpg"
+    },
+    "curry-barker": {
+      "tmdbId": 2381985,
+      "photoPath": "/media/people/curry-barker.jpg"
+    },
+    "jordan-firstman": {
+      "tmdbId": 1760947,
+      "photoPath": "/media/people/jordan-firstman.jpg"
+    },
+    "peter-gamble": {
+      "tmdbId": 1572538,
+      "photoPath": null
+    },
+    "simon-rich": {
+      "tmdbId": 1267186,
+      "photoPath": "/media/people/simon-rich.jpg"
+    },
+    "drew-goddard": {
+      "tmdbId": 47506,
+      "photoPath": "/media/people/drew-goddard.jpg"
+    },
+    "lea-le-dimna": {
+      "tmdbId": 2081858,
+      "photoPath": null
+    },
+    "brian-k-vaughan": {
+      "tmdbId": 209343,
+      "photoPath": "/media/people/brian-k-vaughan.jpg"
+    },
+    "bernard-telsey": {
+      "tmdbId": 58855,
+      "photoPath": "/media/people/bernard-telsey.jpg"
+    },
+    "adam-caldwell": {
+      "tmdbId": 1722204,
+      "photoPath": null
+    },
+    "carmen-cuba": {
+      "tmdbId": 51922,
+      "photoPath": "/media/people/carmen-cuba.jpg"
+    },
+    "rick-montgomery": {
+      "tmdbId": 7415,
+      "photoPath": null
+    },
+    "eva-leira": {
+      "tmdbId": 6530,
+      "photoPath": null
+    },
+    "yolanda-serrano": {
+      "tmdbId": 6531,
+      "photoPath": null
+    },
+    "john-papsidera": {
+      "tmdbId": 561,
+      "photoPath": "/media/people/john-papsidera.jpg"
+    },
+    "sarah-halley-finn": {
+      "tmdbId": 7232,
+      "photoPath": "/media/people/sarah-halley-finn.jpg"
+    },
+    "emmanuel-lubezki": {
+      "tmdbId": 4185,
+      "photoPath": "/media/people/emmanuel-lubezki.jpg"
+    },
+    "linus-sandgren": {
+      "tmdbId": 969171,
+      "photoPath": "/media/people/linus-sandgren.jpg"
+    },
+    "gris-jordana": {
+      "tmdbId": 1578866,
+      "photoPath": null
+    },
+    "hoyte-van-hoytema": {
+      "tmdbId": 74401,
+      "photoPath": "/media/people/hoyte-van-hoytema.jpg"
+    },
+    "greig-fraser": {
+      "tmdbId": 67113,
+      "photoPath": "/media/people/greig-fraser.jpg"
+    },
+    "caleb-deschanel": {
+      "tmdbId": 8750,
+      "photoPath": "/media/people/caleb-deschanel.jpg"
+    },
+    "danny-vermette": {
+      "tmdbId": 1926482,
+      "photoPath": "/media/people/danny-vermette.jpg"
+    },
+    "trevor-johnston": {
+      "tmdbId": 2108881,
+      "photoPath": null
+    },
+    "dennis-gassner": {
+      "tmdbId": 4248,
+      "photoPath": "/media/people/dennis-gassner.jpg"
+    },
+    "richard-l-johnson": {
+      "tmdbId": 8285,
+      "photoPath": null
+    },
+    "anna-pinnock": {
+      "tmdbId": 8384,
+      "photoPath": null
+    },
+    "patrice-vermette": {
+      "tmdbId": 102873,
+      "photoPath": "/media/people/patrice-vermette.jpg"
+    },
+    "shane-vieau": {
+      "tmdbId": 53114,
+      "photoPath": "/media/people/shane-vieau.jpg"
+    },
+    "ruth-de-jong": {
+      "tmdbId": 1299194,
+      "photoPath": "/media/people/ruth-de-jong.jpg"
+    },
+    "larry-dias": {
+      "tmdbId": 21984,
+      "photoPath": null
+    },
+    "charles-wood": {
+      "tmdbId": 32349,
+      "photoPath": "/media/people/charles-wood.jpg"
+    },
+    "john-bush": {
+      "tmdbId": 66552,
+      "photoPath": null
+    },
+    "nelson-lowry": {
+      "tmdbId": 34897,
+      "photoPath": null
+    },
+    "nick-mariana": {
+      "tmdbId": 2149366,
+      "photoPath": null
+    },
+    "nikki-woolsey": {
+      "tmdbId": 3355351,
+      "photoPath": null
+    },
+    "joe-walker": {
+      "tmdbId": 999565,
+      "photoPath": "/media/people/joe-walker.jpg"
+    },
+    "alberto-gutierrez": {
+      "tmdbId": 2389402,
+      "photoPath": "/media/people/alberto-gutierrez.jpg"
+    },
+    "jennifer-lame": {
+      "tmdbId": 1113553,
+      "photoPath": "/media/people/jennifer-lame.jpg"
+    },
+    "joel-negron": {
+      "tmdbId": 13245,
+      "photoPath": "/media/people/joel-negron.jpg"
+    },
+    "adam-locke-norton": {
+      "tmdbId": 1512982,
+      "photoPath": null
+    },
+    "jacqueline-west": {
+      "tmdbId": 958488,
+      "photoPath": "/media/people/jacqueline-west.jpg"
+    },
+    "shirley-kurata": {
+      "tmdbId": 1657806,
+      "photoPath": "/media/people/shirley-kurata.jpg"
+    },
+    "ana-lopez-cobos": {
+      "tmdbId": 1485142,
+      "photoPath": "/media/people/ana-lopez-cobos.jpg"
+    },
+    "ellen-mirojnick": {
+      "tmdbId": 7735,
+      "photoPath": "/media/people/ellen-mirojnick.jpg"
+    },
+    "andras-daniel-toth": {
+      "tmdbId": 2327113,
+      "photoPath": null
+    },
+    "attila-godena-juhasz": {
+      "tmdbId": 2327114,
+      "photoPath": null
+    },
+    "jacqueline-durran": {
+      "tmdbId": 36591,
+      "photoPath": "/media/people/jacqueline-durran.jpg"
+    },
+    "flora-moody": {
+      "tmdbId": 1457306,
+      "photoPath": "/media/people/flora-moody.jpg"
+    },
+    "john-nolan": {
+      "tmdbId": 70225,
+      "photoPath": "/media/people/john-nolan.jpg"
+    },
+    "kazu-hiro": {
+      "tmdbId": 1415341,
+      "photoPath": "/media/people/kazu-hiro.jpg"
+    },
+    "alessandro-bertolazzi": {
+      "tmdbId": 1318874,
+      "photoPath": "/media/people/alessandro-bertolazzi.jpg"
+    },
+    "heike-merker": {
+      "tmdbId": 36402,
+      "photoPath": "/media/people/heike-merker.jpg"
+    },
+    "love-larson": {
+      "tmdbId": 1455302,
+      "photoPath": "/media/people/love-larson.jpg"
+    },
+    "eva-von-bahr": {
+      "tmdbId": 997661,
+      "photoPath": null
+    },
+    "bill-corso": {
+      "tmdbId": 15017,
+      "photoPath": "/media/people/bill-corso.jpg"
+    },
+    "carla-joi-farmer": {
+      "tmdbId": 1532757,
+      "photoPath": "/media/people/carla-joi-farmer.jpg"
+    },
+    "christien-tinsley": {
+      "tmdbId": 61996,
+      "photoPath": "/media/people/christien-tinsley.jpg"
+    },
+    "luisa-abel": {
+      "tmdbId": 1322015,
+      "photoPath": "/media/people/luisa-abel.jpg"
+    },
+    "gloria-casny": {
+      "tmdbId": 1409817,
+      "photoPath": null
+    },
+    "conor-osullivan": {
+      "tmdbId": 1638257,
+      "photoPath": null
+    },
+    "rox-hodenfield": {
+      "tmdbId": 1535727,
+      "photoPath": null
+    },
+    "joe-dunckley": {
+      "tmdbId": 1327838,
+      "photoPath": null
+    },
+    "sarah-rubano": {
+      "tmdbId": 1486822,
+      "photoPath": null
+    },
+    "paul-lambert": {
+      "tmdbId": 14507,
+      "photoPath": "/media/people/paul-lambert.jpg"
+    },
+    "mag-sarnowska": {
+      "tmdbId": 6090061,
+      "photoPath": null
+    },
+    "eric-barba": {
+      "tmdbId": 1415487,
+      "photoPath": "/media/people/eric-barba.jpg"
+    },
+    "gerd-nefzer": {
+      "tmdbId": 1530231,
+      "photoPath": "/media/people/gerd-nefzer.jpg"
+    },
+    "takayuki-ueki": {
+      "tmdbId": 4839776,
+      "photoPath": null
+    },
+    "eisin-okubo": {
+      "tmdbId": 4788498,
+      "photoPath": null
+    },
+    "takashi-yamazaki": {
+      "tmdbId": 43652,
+      "photoPath": "/media/people/takashi-yamazaki.jpg"
+    },
+    "tatsuji-nojima": {
+      "tmdbId": 4499989,
+      "photoPath": "/media/people/tatsuji-nojima.jpg"
+    },
+    "andrew-jackson": {
+      "tmdbId": 62712,
+      "photoPath": "/media/people/andrew-jackson.jpg"
+    },
+    "andrew-lockley": {
+      "tmdbId": 1417828,
+      "photoPath": "/media/people/andrew-lockley.jpg"
+    },
+    "giacomo-mineo": {
+      "tmdbId": 2010392,
+      "photoPath": null
+    },
+    "scott-r-fisher": {
+      "tmdbId": 1357062,
+      "photoPath": "/media/people/scott-r-fisher.jpg"
+    },
+    "neal-scanlan": {
+      "tmdbId": 1468112,
+      "photoPath": null
+    },
+    "chris-corbould": {
+      "tmdbId": 1081073,
+      "photoPath": "/media/people/chris-corbould.jpg"
+    },
+    "steve-emerson": {
+      "tmdbId": 11117,
+      "photoPath": null
+    },
+    "guy-williams": {
+      "tmdbId": 175608,
+      "photoPath": "/media/people/guy-williams.jpg"
+    },
+    "benoit-dubuc": {
+      "tmdbId": 6724875,
+      "photoPath": null
+    },
+    "oliver-jones": {
+      "tmdbId": 1453624,
+      "photoPath": null
+    },
+    "lee-morrison": {
+      "tmdbId": 2086976,
+      "photoPath": "/media/people/lee-morrison.jpg"
+    },
+    "roger-yuan": {
+      "tmdbId": 2974,
+      "photoPath": "/media/people/roger-yuan.jpg"
+    },
+    "kensuke-sonomura": {
+      "tmdbId": 1335001,
+      "photoPath": "/media/people/kensuke-sonomura.jpg"
+    },
+    "dave-macomber": {
+      "tmdbId": 1032029,
+      "photoPath": null
+    },
+    "george-cottle": {
+      "tmdbId": 1081074,
+      "photoPath": "/media/people/george-cottle.jpg"
+    },
+    "colin-follenweider": {
+      "tmdbId": 1352976,
+      "photoPath": "/media/people/colin-follenweider.jpg"
+    },
+    "marlow-warrington-mattei": {
+      "tmdbId": 2151822,
+      "photoPath": "/media/people/marlow-warrington-mattei.jpg"
+    },
+    "christopher-clark-cowan": {
+      "tmdbId": 3419064,
+      "photoPath": "/media/people/christopher-clark-cowan.jpg"
+    },
+    "leonard-woodcock": {
+      "tmdbId": 2773127,
+      "photoPath": "/media/people/leonard-woodcock.jpg"
+    },
+    "peng-zhang": {
+      "tmdbId": 1331704,
+      "photoPath": "/media/people/peng-zhang.jpg"
+    },
+    "gary-clark": {
+      "tmdbId": 2443989,
+      "photoPath": null
+    },
+    "john-carney": {
+      "tmdbId": 45117,
+      "photoPath": "/media/people/john-carney.jpg"
+    },
+    "michael-abels": {
+      "tmdbId": 1761126,
+      "photoPath": "/media/people/michael-abels.jpg"
+    },
+    "emily-bear": {
+      "tmdbId": 3877305,
+      "photoPath": "/media/people/emily-bear.jpg"
+    },
+    "michael-giacchino": {
+      "tmdbId": 15347,
+      "photoPath": "/media/people/michael-giacchino.jpg"
+    },
+    "james-newton-howard": {
+      "tmdbId": 1213,
+      "photoPath": "/media/people/james-newton-howard.jpg"
+    },
+    "henry-jackman": {
+      "tmdbId": 227440,
+      "photoPath": "/media/people/henry-jackman.jpg"
+    },
+    "nami-melumad": {
+      "tmdbId": 2074823,
+      "photoPath": "/media/people/nami-melumad.jpg"
+    },
+    "brandon-roberts": {
+      "tmdbId": 1374340,
+      "photoPath": "/media/people/brandon-roberts.jpg"
+    },
+    "alan-silvestri": {
+      "tmdbId": 37,
+      "photoPath": "/media/people/alan-silvestri.jpg"
+    },
+    "naoki-sato": {
+      "tmdbId": 1537405,
+      "photoPath": null
+    },
+    "ari-balouzian": {
+      "tmdbId": 1966583,
+      "photoPath": "/media/people/ari-balouzian.jpg"
+    },
+    "david-acord": {
+      "tmdbId": 1235786,
+      "photoPath": "/media/people/david-acord.jpg"
+    },
+    "margit-pfeiffer": {
+      "tmdbId": 1352968,
+      "photoPath": null
+    },
+    "chris-scarabosio": {
+      "tmdbId": 1400906,
+      "photoPath": "/media/people/chris-scarabosio.jpg"
+    },
+    "steven-a-morrow": {
+      "tmdbId": 1466245,
+      "photoPath": null
+    },
+    "john-finklea": {
+      "tmdbId": 1347755,
+      "photoPath": null
+    },
+    "dennis-sands": {
+      "tmdbId": 1413169,
+      "photoPath": "/media/people/dennis-sands.jpg"
+    },
+    "gareth-john": {
+      "tmdbId": 1416947,
+      "photoPath": "/media/people/gareth-john.jpg"
+    },
+    "richard-king": {
+      "tmdbId": 1341403,
+      "photoPath": "/media/people/richard-king.jpg"
+    },
+    "ron-bartlett": {
+      "tmdbId": 16177,
+      "photoPath": "/media/people/ron-bartlett.jpg"
+    },
+    "doug-hemphill": {
+      "tmdbId": 1377220,
+      "photoPath": "/media/people/doug-hemphill.jpg"
+    },
+    "clint-bennett": {
+      "tmdbId": 1364427,
+      "photoPath": null
+    },
+    "natsuko-inoue": {
+      "tmdbId": 2483071,
+      "photoPath": null
+    },
+    "hisafumi-takeuchi": {
+      "tmdbId": 3232436,
+      "photoPath": null
+    },
+    "willie-burton": {
+      "tmdbId": 1546115,
+      "photoPath": "/media/people/willie-burton.jpg"
+    },
+    "craig-henighan": {
+      "tmdbId": 1340345,
+      "photoPath": "/media/people/craig-henighan.jpg"
+    },
+    "gary-a-rizzo": {
+      "tmdbId": 138618,
+      "photoPath": "/media/people/gary-a-rizzo.jpg"
+    },
+    "kevin-oconnell": {
+      "tmdbId": 1378171,
+      "photoPath": "/media/people/kevin-oconnell.jpg"
+    },
+    "erik-aadahl": {
+      "tmdbId": 1378695,
+      "photoPath": "/media/people/erik-aadahl.jpg"
+    },
+    "ethan-van-der-ryn": {
+      "tmdbId": 1378696,
+      "photoPath": "/media/people/ethan-van-der-ryn.jpg"
+    },
+    "michael-semanick": {
+      "tmdbId": 1378828,
+      "photoPath": "/media/people/michael-semanick.jpg"
+    },
+    "juan-peralta": {
+      "tmdbId": 8166,
+      "photoPath": null
+    },
+    "stuart-wilson": {
+      "tmdbId": 14344,
+      "photoPath": "/media/people/stuart-wilson.jpg"
+    },
+    "johnnie-burn": {
+      "tmdbId": 1341735,
+      "photoPath": "/media/people/johnnie-burn.jpg"
+    }
+  }
+}

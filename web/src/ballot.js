@@ -1,10 +1,10 @@
-import { countLabel, getJson } from "./api.js";
+import { countLabel, getJson, publicPath } from "./api.js";
 
 let ballotPromise;
 
 export function loadBallot() {
   if (!ballotPromise) {
-    ballotPromise = getJson("/ballot.json").catch((error) => {
+    ballotPromise = getJson(publicPath("ballot.json")).catch((error) => {
       ballotPromise = null;
       throw error;
     });

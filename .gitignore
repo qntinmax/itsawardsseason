@@ -2,9 +2,7 @@ node_modules/
 web/node_modules/
 server/node_modules/
 web/dist/
+web/public/ballot.json
 server/public/
-media/*
-!media/.gitkeep
-data/catalog.json
 data/ingest-report.json
 .env
