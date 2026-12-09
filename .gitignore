@@ -6,3 +6,4 @@ web/public/ballot.json
 server/public/
 data/ingest-report.json
 .env
+*.override.yml
