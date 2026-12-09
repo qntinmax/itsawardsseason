@@ -111,7 +111,7 @@ export function Search() {
 function Face({ src, name }) {
   const [failed, setFailed] = useState(false);
   if (src && !failed) {
-    return <img className="face" src={publicPath(src)} alt="" onError={() => setFailed(true)} />;
+    return <img className="face" src={publicPath(src)} alt="" loading="lazy" decoding="async" onError={() => setFailed(true)} />;
   }
   return (
     <span className="face monogram" aria-hidden="true">

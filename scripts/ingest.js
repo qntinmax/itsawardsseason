@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { normalizeName, slugify } from "../shared/slug.js";
+import { PHOTO_WIDTH, POSTER_WIDTH, writeWebp } from "./images.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dataDir = path.join(root, "data");
@@ -77,12 +78,12 @@ async function main() {
     return run;
   }
 
-  async function download(imagePath, destination) {
+  async function download(imagePath, destination, width) {
     if (!imagePath) return false;
     const response = await fetch(`https://image.tmdb.org/t/p/w780${imagePath}`);
     if (!response.ok) return false;
     const bytes = Buffer.from(await response.arrayBuffer());
-    fs.writeFileSync(destination, bytes);
+    await writeWebp(bytes, destination, width);
     return true;
   }
 
@@ -129,8 +130,8 @@ async function main() {
       .map((genreId) => genreNames.get(genreId) || movie.genres?.find((genre) => genre.id === genreId)?.name)
       .filter(Boolean);
     const rating = movie.vote_average > 0 ? Math.round(movie.vote_average * 10) / 10 : null;
-    const posterFile = path.join(mediaDir, "posters", `${id}.jpg`);
-    const saved = await download(movie.poster_path, posterFile);
+    const posterFile = path.join(mediaDir, "posters", `${id}.webp`);
+    const saved = await download(movie.poster_path, posterFile, POSTER_WIDTH);
     catalog.films[id] = {
       tmdbId: movie.id,
       year: yearOf(movie.release_date),
@@ -138,7 +139,7 @@ async function main() {
       genres,
       rating,
       ratingSource: rating == null ? null : "tmdb",
-      posterPath: saved ? `/media/posters/${id}.jpg` : null,
+      posterPath: saved ? `/media/posters/${id}.webp` : null,
     };
     report.matchedFilms.push(title);
       if (report.matchedFilms.length % 10 === 0) console.log(`films ${report.matchedFilms.length}`);
@@ -170,11 +171,11 @@ async function main() {
       person = exact[0];
     }
 
-    const photoFile = path.join(mediaDir, "people", `${id}.jpg`);
-    const saved = await download(person.profile_path, photoFile);
+    const photoFile = path.join(mediaDir, "people", `${id}.webp`);
+    const saved = await download(person.profile_path, photoFile, PHOTO_WIDTH);
     catalog.persons[id] = {
       tmdbId: person.id,
-      photoPath: saved ? `/media/people/${id}.jpg` : null,
+      photoPath: saved ? `/media/people/${id}.webp` : null,
     };
     report.matchedPeople.push(name);
       if (report.matchedPeople.length % 25 === 0) console.log(`people ${report.matchedPeople.length}`);

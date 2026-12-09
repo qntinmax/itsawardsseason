@@ -9,7 +9,7 @@
       ],
       "rating": 7.7,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/all-of-a-sudden.jpg"
+      "posterPath": "/media/posters/all-of-a-sudden.webp"
     },
     "club-kid": {
       "tmdbId": 1585239,
@@ -21,7 +21,7 @@
       ],
       "rating": 7.9,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/club-kid.jpg"
+      "posterPath": "/media/posters/club-kid.webp"
     },
     "fjord": {
       "tmdbId": 1401459,
@@ -32,7 +32,7 @@
       ],
       "rating": 7.3,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/fjord.jpg"
+      "posterPath": "/media/posters/fjord.webp"
     },
     "la-bola-negra": {
       "tmdbId": 1422041,
@@ -44,7 +44,7 @@
       ],
       "rating": 7.8,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/la-bola-negra.jpg"
+      "posterPath": "/media/posters/la-bola-negra.webp"
     },
     "the-odyssey": {
       "tmdbId": 1368337,
@@ -57,7 +57,7 @@
       ],
       "rating": 8,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/the-odyssey.jpg"
+      "posterPath": "/media/posters/the-odyssey.webp"
     },
     "possible-love": {
       "tmdbId": 1483525,
@@ -68,7 +68,7 @@
       ],
       "rating": 7.2,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/possible-love.jpg"
+      "posterPath": "/media/posters/possible-love.webp"
     },
     "the-debut": {
       "tmdbId": 1391239,
@@ -81,7 +81,7 @@
       ],
       "rating": 7,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/the-debut.jpg"
+      "posterPath": "/media/posters/the-debut.webp"
     },
     "i-play-rocky": {
       "tmdbId": 1286656,
@@ -93,7 +93,7 @@
       ],
       "rating": 8.2,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/i-play-rocky.jpg"
+      "posterPath": "/media/posters/i-play-rocky.webp"
     },
     "the-invite": {
       "tmdbId": 950028,
@@ -106,7 +106,7 @@
       ],
       "rating": 7.2,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/the-invite.jpg"
+      "posterPath": "/media/posters/the-invite.webp"
     },
     "obsession": {
       "tmdbId": 1339713,
@@ -118,7 +118,7 @@
       ],
       "rating": 8.1,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/obsession.jpg"
+      "posterPath": "/media/posters/obsession.webp"
     },
     "project-hail-mary": {
       "tmdbId": 687163,
@@ -130,7 +130,7 @@
       ],
       "rating": 8.6,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/project-hail-mary.jpg"
+      "posterPath": "/media/posters/project-hail-mary.webp"
     },
     "wild-horse-nine": {
       "tmdbId": 891621,
@@ -143,7 +143,7 @@
       ],
       "rating": 7.9,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/wild-horse-nine.jpg"
+      "posterPath": "/media/posters/wild-horse-nine.webp"
     },
     "coyote-vs-acme": {
       "tmdbId": 1204680,
@@ -157,7 +157,7 @@
       ],
       "rating": 8.1,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/coyote-vs-acme.jpg"
+      "posterPath": "/media/posters/coyote-vs-acme.webp"
     },
     "iron-boy": {
       "tmdbId": 947493,
@@ -170,7 +170,7 @@
       ],
       "rating": 8.1,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/iron-boy.jpg"
+      "posterPath": "/media/posters/iron-boy.webp"
     },
     "ray-gunn": {
       "tmdbId": 940009,
@@ -184,7 +184,7 @@
       ],
       "rating": 9.1,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/ray-gunn.jpg"
+      "posterPath": "/media/posters/ray-gunn.webp"
     },
     "tangles": {
       "tmdbId": 1316999,
@@ -198,7 +198,7 @@
       ],
       "rating": 3,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/tangles.jpg"
+      "posterPath": "/media/posters/tangles.webp"
     },
     "toy-story-5": {
       "tmdbId": 1084244,
@@ -212,7 +212,7 @@
       ],
       "rating": 8.2,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/toy-story-5.jpg"
+      "posterPath": "/media/posters/toy-story-5.webp"
     },
     "wildwood": {
       "tmdbId": 791523,
@@ -225,7 +225,7 @@
       ],
       "rating": 8.4,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/wildwood.jpg"
+      "posterPath": "/media/posters/wildwood.webp"
     },
     "backrooms": {
       "tmdbId": 1083381,
@@ -238,7 +238,7 @@
       ],
       "rating": 7,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/backrooms.jpg"
+      "posterPath": "/media/posters/backrooms.webp"
     },
     "godzilla-minus-zero": {
       "tmdbId": 1381071,
@@ -251,7 +251,7 @@
       ],
       "rating": 7.6,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/godzilla-minus-zero.jpg"
+      "posterPath": "/media/posters/godzilla-minus-zero.webp"
     },
     "michael": {
       "tmdbId": 936075,
@@ -263,7 +263,7 @@
       ],
       "rating": 8.6,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/michael.jpg"
+      "posterPath": "/media/posters/michael.webp"
     },
     "spider-man-brand-new-day": {
       "tmdbId": 969681,
@@ -276,7 +276,7 @@
       ],
       "rating": 8.4,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/spider-man-brand-new-day.jpg"
+      "posterPath": "/media/posters/spider-man-brand-new-day.webp"
     },
     "you-can-see-everything": {
       "tmdbId": 1765072,
@@ -287,7 +287,7 @@
       ],
       "rating": 8.3,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/you-can-see-everything.jpg"
+      "posterPath": "/media/posters/you-can-see-everything.webp"
     },
     "fatherland": {
       "tmdbId": 1437696,
@@ -299,7 +299,7 @@
       ],
       "rating": 7,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/fatherland.jpg"
+      "posterPath": "/media/posters/fatherland.webp"
     },
     "minotaur": {
       "tmdbId": 848700,
@@ -312,7 +312,7 @@
       ],
       "rating": 7.3,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/minotaur.jpg"
+      "posterPath": "/media/posters/minotaur.webp"
     },
     "disclosure-day": {
       "tmdbId": 1275779,
@@ -324,7 +324,7 @@
       ],
       "rating": 7.4,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/disclosure-day.jpg"
+      "posterPath": "/media/posters/disclosure-day.webp"
     },
     "rose": {
       "tmdbId": 1176962,
@@ -337,7 +337,7 @@
       ],
       "rating": 7.6,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/rose.jpg"
+      "posterPath": "/media/posters/rose.webp"
     },
     "gentle-monster": {
       "tmdbId": 1473148,
@@ -349,7 +349,7 @@
       ],
       "rating": 6.7,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/gentle-monster.jpg"
+      "posterPath": "/media/posters/gentle-monster.webp"
     },
     "behemoth": {
       "tmdbId": 1452168,
@@ -361,7 +361,7 @@
       ],
       "rating": 7.3,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/behemoth.jpg"
+      "posterPath": "/media/posters/behemoth.webp"
     },
     "primetime": {
       "tmdbId": 1375441,
@@ -374,7 +374,7 @@
       ],
       "rating": 6.7,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/primetime.jpg"
+      "posterPath": "/media/posters/primetime.webp"
     },
     "elsinore": {
       "tmdbId": 1599230,
@@ -385,7 +385,7 @@
       ],
       "rating": 8,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/elsinore.jpg"
+      "posterPath": "/media/posters/elsinore.webp"
     },
     "the-only-living-pickpocket-in-new-york": {
       "tmdbId": 1458099,
@@ -398,7 +398,7 @@
       ],
       "rating": 7.2,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/the-only-living-pickpocket-in-new-york.jpg"
+      "posterPath": "/media/posters/the-only-living-pickpocket-in-new-york.webp"
     },
     "wicker": {
       "tmdbId": 1195803,
@@ -411,7 +411,7 @@
       ],
       "rating": 7.6,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/wicker.jpg"
+      "posterPath": "/media/posters/wicker.webp"
     },
     "teenage-sex-and-death-at-camp-miasma": {
       "tmdbId": 1240889,
@@ -424,7 +424,7 @@
       ],
       "rating": 6.1,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/teenage-sex-and-death-at-camp-miasma.jpg"
+      "posterPath": "/media/posters/teenage-sex-and-death-at-camp-miasma.webp"
     },
     "the-drama": {
       "tmdbId": 1325734,
@@ -437,7 +437,7 @@
       ],
       "rating": 6.9,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/the-drama.jpg"
+      "posterPath": "/media/posters/the-drama.webp"
     },
     "artificial": {
       "tmdbId": 1492198,
@@ -450,7 +450,7 @@
       ],
       "rating": null,
       "ratingSource": null,
-      "posterPath": "/media/posters/artificial.jpg"
+      "posterPath": "/media/posters/artificial.webp"
     },
     "digger": {
       "tmdbId": 1248832,
@@ -463,7 +463,7 @@
       ],
       "rating": 7.5,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/digger.jpg"
+      "posterPath": "/media/posters/digger.webp"
     },
     "tender-loving-care": {
       "tmdbId": 1370191,
@@ -475,7 +475,7 @@
       ],
       "rating": 6,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/tender-loving-care.jpg"
+      "posterPath": "/media/posters/tender-loving-care.webp"
     },
     "dune-part-three": {
       "tmdbId": 1170608,
@@ -487,7 +487,7 @@
       ],
       "rating": null,
       "ratingSource": null,
-      "posterPath": "/media/posters/dune-part-three.jpg"
+      "posterPath": "/media/posters/dune-part-three.webp"
     },
     "mouse": {
       "tmdbId": 1241052,
@@ -499,7 +499,7 @@
       ],
       "rating": 6.3,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/mouse.jpg"
+      "posterPath": "/media/posters/mouse.webp"
     },
     "josephine": {
       "tmdbId": 1299329,
@@ -511,7 +511,7 @@
       ],
       "rating": 8.6,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/josephine.jpg"
+      "posterPath": "/media/posters/josephine.webp"
     },
     "being-heumann": {
       "tmdbId": 1050981,
@@ -523,7 +523,7 @@
       ],
       "rating": 6.8,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/being-heumann.jpg"
+      "posterPath": "/media/posters/being-heumann.webp"
     },
     "i-love-boosters": {
       "tmdbId": 1227877,
@@ -536,7 +536,7 @@
       ],
       "rating": 6.4,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/i-love-boosters.jpg"
+      "posterPath": "/media/posters/i-love-boosters.webp"
     },
     "wuthering-heights": {
       "tmdbId": 1316092,
@@ -548,7 +548,7 @@
       ],
       "rating": 6.6,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/wuthering-heights.jpg"
+      "posterPath": "/media/posters/wuthering-heights.webp"
     },
     "28-years-later-the-bone-temple": {
       "tmdbId": 1272837,
@@ -561,7 +561,7 @@
       ],
       "rating": 7.1,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/28-years-later-the-bone-temple.jpg"
+      "posterPath": "/media/posters/28-years-later-the-bone-temple.webp"
     },
     "the-furious": {
       "tmdbId": 1280738,
@@ -574,7 +574,7 @@
       ],
       "rating": 8.2,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/the-furious.jpg"
+      "posterPath": "/media/posters/the-furious.webp"
     },
     "the-further-mis-adventures-of-cliff-booth": {
       "tmdbId": 1457866,
@@ -587,7 +587,7 @@
       ],
       "rating": 7.8,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/the-further-mis-adventures-of-cliff-booth.jpg"
+      "posterPath": "/media/posters/the-further-mis-adventures-of-cliff-booth.webp"
     },
     "hoppers": {
       "tmdbId": 1327819,
@@ -602,7 +602,7 @@
       ],
       "rating": 8.1,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/hoppers.jpg"
+      "posterPath": "/media/posters/hoppers.webp"
     },
     "the-sheep-detectives": {
       "tmdbId": 1301421,
@@ -615,7 +615,7 @@
       ],
       "rating": 7.9,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/the-sheep-detectives.jpg"
+      "posterPath": "/media/posters/the-sheep-detectives.webp"
     },
     "power-ballad": {
       "tmdbId": 1284016,
@@ -628,7 +628,7 @@
       ],
       "rating": 7.1,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/power-ballad.jpg"
+      "posterPath": "/media/posters/power-ballad.webp"
     },
     "tuner": {
       "tmdbId": 1340206,
@@ -641,181 +641,181 @@
       ],
       "rating": 7.5,
       "ratingSource": "tmdb",
-      "posterPath": "/media/posters/tuner.jpg"
+      "posterPath": "/media/posters/tuner.webp"
     }
   },
   "persons": {
     "emily-blunt": {
       "tmdbId": 5081,
-      "photoPath": "/media/people/emily-blunt.jpg"
+      "photoPath": "/media/people/emily-blunt.webp"
     },
     "jeon-do-yeon": {
       "tmdbId": 20737,
-      "photoPath": "/media/people/jeon-do-yeon.jpg"
+      "photoPath": "/media/people/jeon-do-yeon.webp"
     },
     "virginie-efira": {
       "tmdbId": 118178,
-      "photoPath": "/media/people/virginie-efira.jpg"
+      "photoPath": "/media/people/virginie-efira.webp"
     },
     "sandra-huller": {
       "tmdbId": 7152,
-      "photoPath": "/media/people/sandra-huller.jpg"
+      "photoPath": "/media/people/sandra-huller.webp"
     },
     "renate-reinsve": {
       "tmdbId": 1576786,
-      "photoPath": "/media/people/renate-reinsve.jpg"
+      "photoPath": "/media/people/renate-reinsve.webp"
     },
     "lea-seydoux": {
       "tmdbId": 121529,
-      "photoPath": "/media/people/lea-seydoux.jpg"
+      "photoPath": "/media/people/lea-seydoux.webp"
     },
     "matt-damon": {
       "tmdbId": 1892,
-      "photoPath": "/media/people/matt-damon.jpg"
+      "photoPath": "/media/people/matt-damon.webp"
     },
     "pedro-pascal": {
       "tmdbId": 1253360,
-      "photoPath": "/media/people/pedro-pascal.jpg"
+      "photoPath": "/media/people/pedro-pascal.webp"
     },
     "robert-pattinson": {
       "tmdbId": 11288,
-      "photoPath": "/media/people/robert-pattinson.jpg"
+      "photoPath": "/media/people/robert-pattinson.webp"
     },
     "andrew-scott": {
       "tmdbId": 125660,
-      "photoPath": "/media/people/andrew-scott.jpg"
+      "photoPath": "/media/people/andrew-scott.webp"
     },
     "sebastian-stan": {
       "tmdbId": 60898,
-      "photoPath": "/media/people/sebastian-stan.jpg"
+      "photoPath": "/media/people/sebastian-stan.webp"
     },
     "john-turturro": {
       "tmdbId": 1241,
-      "photoPath": "/media/people/john-turturro.jpg"
+      "photoPath": "/media/people/john-turturro.webp"
     },
     "olivia-colman": {
       "tmdbId": 39187,
-      "photoPath": "/media/people/olivia-colman.jpg"
+      "photoPath": "/media/people/olivia-colman.webp"
     },
     "hannah-einbinder": {
       "tmdbId": 2559506,
-      "photoPath": "/media/people/hannah-einbinder.jpg"
+      "photoPath": "/media/people/hannah-einbinder.webp"
     },
     "julianne-moore": {
       "tmdbId": 1231,
-      "photoPath": "/media/people/julianne-moore.jpg"
+      "photoPath": "/media/people/julianne-moore.webp"
     },
     "inde-navarrette": {
       "tmdbId": 2638587,
-      "photoPath": "/media/people/inde-navarrette.jpg"
+      "photoPath": "/media/people/inde-navarrette.webp"
     },
     "olivia-wilde": {
       "tmdbId": 59315,
-      "photoPath": "/media/people/olivia-wilde.jpg"
+      "photoPath": "/media/people/olivia-wilde.webp"
     },
     "zendaya": {
       "tmdbId": 505710,
-      "photoPath": "/media/people/zendaya.jpg"
+      "photoPath": "/media/people/zendaya.webp"
     },
     "yura-borisov": {
       "tmdbId": 1266686,
-      "photoPath": "/media/people/yura-borisov.jpg"
+      "photoPath": "/media/people/yura-borisov.webp"
     },
     "tom-cruise": {
       "tmdbId": 500,
-      "photoPath": "/media/people/tom-cruise.jpg"
+      "photoPath": "/media/people/tom-cruise.webp"
     },
     "ryan-gosling": {
       "tmdbId": 30614,
-      "photoPath": "/media/people/ryan-gosling.jpg"
+      "photoPath": "/media/people/ryan-gosling.webp"
     },
     "anthony-ippolito": {
       "tmdbId": 1496755,
-      "photoPath": "/media/people/anthony-ippolito.jpg"
+      "photoPath": "/media/people/anthony-ippolito.webp"
     },
     "john-malkovich": {
       "tmdbId": 6949,
-      "photoPath": "/media/people/john-malkovich.jpg"
+      "photoPath": "/media/people/john-malkovich.webp"
     },
     "seth-rogen": {
       "tmdbId": 19274,
-      "photoPath": "/media/people/seth-rogen.jpg"
+      "photoPath": "/media/people/seth-rogen.webp"
     },
     "penelope-cruz": {
       "tmdbId": 955,
-      "photoPath": "/media/people/penelope-cruz.jpg"
+      "photoPath": "/media/people/penelope-cruz.webp"
     },
     "anne-hathaway": {
       "tmdbId": 1813,
-      "photoPath": "/media/people/anne-hathaway.jpg"
+      "photoPath": "/media/people/anne-hathaway.webp"
     },
     "samantha-morton": {
       "tmdbId": 2206,
-      "photoPath": "/media/people/samantha-morton.jpg"
+      "photoPath": "/media/people/samantha-morton.webp"
     },
     "kate-oflynn": {
       "tmdbId": 65446,
-      "photoPath": "/media/people/kate-oflynn.jpg"
+      "photoPath": "/media/people/kate-oflynn.webp"
     },
     "tao-okamoto": {
       "tmdbId": 1156024,
-      "photoPath": "/media/people/tao-okamoto.jpg"
+      "photoPath": "/media/people/tao-okamoto.webp"
     },
     "andrew-garfield": {
       "tmdbId": 37625,
-      "photoPath": "/media/people/andrew-garfield.jpg"
+      "photoPath": "/media/people/andrew-garfield.webp"
     },
     "paul-giamatti": {
       "tmdbId": 13242,
-      "photoPath": "/media/people/paul-giamatti.jpg"
+      "photoPath": "/media/people/paul-giamatti.webp"
     },
     "guitarricadelafuente": {
       "tmdbId": 3153596,
-      "photoPath": "/media/people/guitarricadelafuente.jpg"
+      "photoPath": "/media/people/guitarricadelafuente.webp"
     },
     "john-leguizamo": {
       "tmdbId": 5723,
-      "photoPath": "/media/people/john-leguizamo.jpg"
+      "photoPath": "/media/people/john-leguizamo.webp"
     },
     "edward-norton": {
       "tmdbId": 819,
-      "photoPath": "/media/people/edward-norton.jpg"
+      "photoPath": "/media/people/edward-norton.webp"
     },
     "sam-rockwell": {
       "tmdbId": 6807,
-      "photoPath": "/media/people/sam-rockwell.jpg"
+      "photoPath": "/media/people/sam-rockwell.webp"
     },
     "javier-calvo": {
       "tmdbId": 1443615,
-      "photoPath": "/media/people/javier-calvo.jpg"
+      "photoPath": "/media/people/javier-calvo.webp"
     },
     "javier-ambrossi": {
       "tmdbId": 95606,
-      "photoPath": "/media/people/javier-ambrossi.jpg"
+      "photoPath": "/media/people/javier-ambrossi.webp"
     },
     "jesse-eisenberg": {
       "tmdbId": 44735,
-      "photoPath": "/media/people/jesse-eisenberg.jpg"
+      "photoPath": "/media/people/jesse-eisenberg.webp"
     },
     "alejandro-g-inarritu": {
       "tmdbId": 223,
-      "photoPath": "/media/people/alejandro-g-inarritu.jpg"
+      "photoPath": "/media/people/alejandro-g-inarritu.webp"
     },
     "martin-mcdonagh": {
       "tmdbId": 54472,
-      "photoPath": "/media/people/martin-mcdonagh.jpg"
+      "photoPath": "/media/people/martin-mcdonagh.webp"
     },
     "christopher-nolan": {
       "tmdbId": 525,
-      "photoPath": "/media/people/christopher-nolan.jpg"
+      "photoPath": "/media/people/christopher-nolan.webp"
     },
     "alberto-conejero": {
       "tmdbId": 3337887,
-      "photoPath": "/media/people/alberto-conejero.jpg"
+      "photoPath": "/media/people/alberto-conejero.webp"
     },
     "lee-chang-dong": {
       "tmdbId": 96657,
-      "photoPath": "/media/people/lee-chang-dong.jpg"
+      "photoPath": "/media/people/lee-chang-dong.webp"
     },
     "oh-jung-mi": {
       "tmdbId": 1850953,
@@ -823,71 +823,71 @@
     },
     "ryusuke-hamaguchi": {
       "tmdbId": 1487492,
-      "photoPath": "/media/people/ryusuke-hamaguchi.jpg"
+      "photoPath": "/media/people/ryusuke-hamaguchi.webp"
     },
     "will-mccormack": {
       "tmdbId": 78500,
-      "photoPath": "/media/people/will-mccormack.jpg"
+      "photoPath": "/media/people/will-mccormack.webp"
     },
     "rashida-jones": {
       "tmdbId": 80591,
-      "photoPath": "/media/people/rashida-jones.jpg"
+      "photoPath": "/media/people/rashida-jones.webp"
     },
     "damon-albarn": {
       "tmdbId": 64188,
-      "photoPath": "/media/people/damon-albarn.jpg"
+      "photoPath": "/media/people/damon-albarn.webp"
     },
     "ludwig-goransson": {
       "tmdbId": 928158,
-      "photoPath": "/media/people/ludwig-goransson.jpg"
+      "photoPath": "/media/people/ludwig-goransson.webp"
     },
     "daniel-pemberton": {
       "tmdbId": 582922,
-      "photoPath": "/media/people/daniel-pemberton.jpg"
+      "photoPath": "/media/people/daniel-pemberton.webp"
     },
     "raul-refree": {
       "tmdbId": 2271551,
-      "photoPath": "/media/people/raul-refree.jpg"
+      "photoPath": "/media/people/raul-refree.webp"
     },
     "hans-zimmer": {
       "tmdbId": 947,
-      "photoPath": "/media/people/hans-zimmer.jpg"
+      "photoPath": "/media/people/hans-zimmer.webp"
     },
     "taylor-swift": {
       "tmdbId": 212208,
-      "photoPath": "/media/people/taylor-swift.jpg"
+      "photoPath": "/media/people/taylor-swift.webp"
     },
     "jack-antonoff": {
       "tmdbId": 931162,
-      "photoPath": "/media/people/jack-antonoff.jpg"
+      "photoPath": "/media/people/jack-antonoff.webp"
     },
     "colin-meloy": {
       "tmdbId": 1194157,
-      "photoPath": "/media/people/colin-meloy.jpg"
+      "photoPath": "/media/people/colin-meloy.webp"
     },
     "james-blake": {
       "tmdbId": 2356303,
-      "photoPath": "/media/people/james-blake.jpg"
+      "photoPath": "/media/people/james-blake.webp"
     },
     "travis-scott": {
       "tmdbId": 1978406,
-      "photoPath": "/media/people/travis-scott.jpg"
+      "photoPath": "/media/people/travis-scott.webp"
     },
     "lukas-frank": {
       "tmdbId": 5632793,
-      "photoPath": "/media/people/lukas-frank.jpg"
+      "photoPath": "/media/people/lukas-frank.webp"
     },
     "sophie-okonedo": {
       "tmdbId": 2598,
-      "photoPath": "/media/people/sophie-okonedo.jpg"
+      "photoPath": "/media/people/sophie-okonedo.webp"
     },
     "amanda-seyfried": {
       "tmdbId": 71070,
-      "photoPath": "/media/people/amanda-seyfried.jpg"
+      "photoPath": "/media/people/amanda-seyfried.webp"
     },
     "reggie-absolom": {
       "tmdbId": 5171095,
-      "photoPath": "/media/people/reggie-absolom.jpg"
+      "photoPath": "/media/people/reggie-absolom.webp"
     },
     "vanessa-ceban": {
       "tmdbId": 6194923,
@@ -895,39 +895,39 @@
     },
     "katherine-mallen-kupferer": {
       "tmdbId": 4019845,
-      "photoPath": "/media/people/katherine-mallen-kupferer.jpg"
+      "photoPath": "/media/people/katherine-mallen-kupferer.webp"
     },
     "mason-reeves": {
       "tmdbId": 4823100,
-      "photoPath": "/media/people/mason-reeves.jpg"
+      "photoPath": "/media/people/mason-reeves.webp"
     },
     "alexa-swinton": {
       "tmdbId": 2380384,
-      "photoPath": "/media/people/alexa-swinton.jpg"
+      "photoPath": "/media/people/alexa-swinton.webp"
     },
     "juliano-valdi": {
       "tmdbId": 4487890,
-      "photoPath": "/media/people/juliano-valdi.jpg"
+      "photoPath": "/media/people/juliano-valdi.webp"
     },
     "nathan-fielder": {
       "tmdbId": 1212667,
-      "photoPath": "/media/people/nathan-fielder.jpg"
+      "photoPath": "/media/people/nathan-fielder.webp"
     },
     "lance-oppenheim": {
       "tmdbId": 1405665,
-      "photoPath": "/media/people/lance-oppenheim.jpg"
+      "photoPath": "/media/people/lance-oppenheim.webp"
     },
     "denis-villeneuve": {
       "tmdbId": 137427,
-      "photoPath": "/media/people/denis-villeneuve.jpg"
+      "photoPath": "/media/people/denis-villeneuve.webp"
     },
     "curry-barker": {
       "tmdbId": 2381985,
-      "photoPath": "/media/people/curry-barker.jpg"
+      "photoPath": "/media/people/curry-barker.webp"
     },
     "jordan-firstman": {
       "tmdbId": 1760947,
-      "photoPath": "/media/people/jordan-firstman.jpg"
+      "photoPath": "/media/people/jordan-firstman.webp"
     },
     "peter-gamble": {
       "tmdbId": 1572538,
@@ -935,11 +935,11 @@
     },
     "simon-rich": {
       "tmdbId": 1267186,
-      "photoPath": "/media/people/simon-rich.jpg"
+      "photoPath": "/media/people/simon-rich.webp"
     },
     "drew-goddard": {
       "tmdbId": 47506,
-      "photoPath": "/media/people/drew-goddard.jpg"
+      "photoPath": "/media/people/drew-goddard.webp"
     },
     "lea-le-dimna": {
       "tmdbId": 2081858,
@@ -947,11 +947,11 @@
     },
     "brian-k-vaughan": {
       "tmdbId": 209343,
-      "photoPath": "/media/people/brian-k-vaughan.jpg"
+      "photoPath": "/media/people/brian-k-vaughan.webp"
     },
     "bernard-telsey": {
       "tmdbId": 58855,
-      "photoPath": "/media/people/bernard-telsey.jpg"
+      "photoPath": "/media/people/bernard-telsey.webp"
     },
     "adam-caldwell": {
       "tmdbId": 1722204,
@@ -959,7 +959,7 @@
     },
     "carmen-cuba": {
       "tmdbId": 51922,
-      "photoPath": "/media/people/carmen-cuba.jpg"
+      "photoPath": "/media/people/carmen-cuba.webp"
     },
     "rick-montgomery": {
       "tmdbId": 7415,
@@ -975,19 +975,19 @@
     },
     "john-papsidera": {
       "tmdbId": 561,
-      "photoPath": "/media/people/john-papsidera.jpg"
+      "photoPath": "/media/people/john-papsidera.webp"
     },
     "sarah-halley-finn": {
       "tmdbId": 7232,
-      "photoPath": "/media/people/sarah-halley-finn.jpg"
+      "photoPath": "/media/people/sarah-halley-finn.webp"
     },
     "emmanuel-lubezki": {
       "tmdbId": 4185,
-      "photoPath": "/media/people/emmanuel-lubezki.jpg"
+      "photoPath": "/media/people/emmanuel-lubezki.webp"
     },
     "linus-sandgren": {
       "tmdbId": 969171,
-      "photoPath": "/media/people/linus-sandgren.jpg"
+      "photoPath": "/media/people/linus-sandgren.webp"
     },
     "gris-jordana": {
       "tmdbId": 1578866,
@@ -995,19 +995,19 @@
     },
     "hoyte-van-hoytema": {
       "tmdbId": 74401,
-      "photoPath": "/media/people/hoyte-van-hoytema.jpg"
+      "photoPath": "/media/people/hoyte-van-hoytema.webp"
     },
     "greig-fraser": {
       "tmdbId": 67113,
-      "photoPath": "/media/people/greig-fraser.jpg"
+      "photoPath": "/media/people/greig-fraser.webp"
     },
     "caleb-deschanel": {
       "tmdbId": 8750,
-      "photoPath": "/media/people/caleb-deschanel.jpg"
+      "photoPath": "/media/people/caleb-deschanel.webp"
     },
     "danny-vermette": {
       "tmdbId": 1926482,
-      "photoPath": "/media/people/danny-vermette.jpg"
+      "photoPath": "/media/people/danny-vermette.webp"
     },
     "trevor-johnston": {
       "tmdbId": 2108881,
@@ -1015,7 +1015,7 @@
     },
     "dennis-gassner": {
       "tmdbId": 4248,
-      "photoPath": "/media/people/dennis-gassner.jpg"
+      "photoPath": "/media/people/dennis-gassner.webp"
     },
     "richard-l-johnson": {
       "tmdbId": 8285,
@@ -1027,15 +1027,15 @@
     },
     "patrice-vermette": {
       "tmdbId": 102873,
-      "photoPath": "/media/people/patrice-vermette.jpg"
+      "photoPath": "/media/people/patrice-vermette.webp"
     },
     "shane-vieau": {
       "tmdbId": 53114,
-      "photoPath": "/media/people/shane-vieau.jpg"
+      "photoPath": "/media/people/shane-vieau.webp"
     },
     "ruth-de-jong": {
       "tmdbId": 1299194,
-      "photoPath": "/media/people/ruth-de-jong.jpg"
+      "photoPath": "/media/people/ruth-de-jong.webp"
     },
     "larry-dias": {
       "tmdbId": 21984,
@@ -1043,7 +1043,7 @@
     },
     "charles-wood": {
       "tmdbId": 32349,
-      "photoPath": "/media/people/charles-wood.jpg"
+      "photoPath": "/media/people/charles-wood.webp"
     },
     "john-bush": {
       "tmdbId": 66552,
@@ -1063,19 +1063,19 @@
     },
     "joe-walker": {
       "tmdbId": 999565,
-      "photoPath": "/media/people/joe-walker.jpg"
+      "photoPath": "/media/people/joe-walker.webp"
     },
     "alberto-gutierrez": {
       "tmdbId": 2389402,
-      "photoPath": "/media/people/alberto-gutierrez.jpg"
+      "photoPath": "/media/people/alberto-gutierrez.webp"
     },
     "jennifer-lame": {
       "tmdbId": 1113553,
-      "photoPath": "/media/people/jennifer-lame.jpg"
+      "photoPath": "/media/people/jennifer-lame.webp"
     },
     "joel-negron": {
       "tmdbId": 13245,
-      "photoPath": "/media/people/joel-negron.jpg"
+      "photoPath": "/media/people/joel-negron.webp"
     },
     "adam-locke-norton": {
       "tmdbId": 1512982,
@@ -1083,19 +1083,19 @@
     },
     "jacqueline-west": {
       "tmdbId": 958488,
-      "photoPath": "/media/people/jacqueline-west.jpg"
+      "photoPath": "/media/people/jacqueline-west.webp"
     },
     "shirley-kurata": {
       "tmdbId": 1657806,
-      "photoPath": "/media/people/shirley-kurata.jpg"
+      "photoPath": "/media/people/shirley-kurata.webp"
     },
     "ana-lopez-cobos": {
       "tmdbId": 1485142,
-      "photoPath": "/media/people/ana-lopez-cobos.jpg"
+      "photoPath": "/media/people/ana-lopez-cobos.webp"
     },
     "ellen-mirojnick": {
       "tmdbId": 7735,
-      "photoPath": "/media/people/ellen-mirojnick.jpg"
+      "photoPath": "/media/people/ellen-mirojnick.webp"
     },
     "andras-daniel-toth": {
       "tmdbId": 2327113,
@@ -1107,31 +1107,31 @@
     },
     "jacqueline-durran": {
       "tmdbId": 36591,
-      "photoPath": "/media/people/jacqueline-durran.jpg"
+      "photoPath": "/media/people/jacqueline-durran.webp"
     },
     "flora-moody": {
       "tmdbId": 1457306,
-      "photoPath": "/media/people/flora-moody.jpg"
+      "photoPath": "/media/people/flora-moody.webp"
     },
     "john-nolan": {
       "tmdbId": 70225,
-      "photoPath": "/media/people/john-nolan.jpg"
+      "photoPath": "/media/people/john-nolan.webp"
     },
     "kazu-hiro": {
       "tmdbId": 1415341,
-      "photoPath": "/media/people/kazu-hiro.jpg"
+      "photoPath": "/media/people/kazu-hiro.webp"
     },
     "alessandro-bertolazzi": {
       "tmdbId": 1318874,
-      "photoPath": "/media/people/alessandro-bertolazzi.jpg"
+      "photoPath": "/media/people/alessandro-bertolazzi.webp"
     },
     "heike-merker": {
       "tmdbId": 36402,
-      "photoPath": "/media/people/heike-merker.jpg"
+      "photoPath": "/media/people/heike-merker.webp"
     },
     "love-larson": {
       "tmdbId": 1455302,
-      "photoPath": "/media/people/love-larson.jpg"
+      "photoPath": "/media/people/love-larson.webp"
     },
     "eva-von-bahr": {
       "tmdbId": 997661,
@@ -1139,19 +1139,19 @@
     },
     "bill-corso": {
       "tmdbId": 15017,
-      "photoPath": "/media/people/bill-corso.jpg"
+      "photoPath": "/media/people/bill-corso.webp"
     },
     "carla-joi-farmer": {
       "tmdbId": 1532757,
-      "photoPath": "/media/people/carla-joi-farmer.jpg"
+      "photoPath": "/media/people/carla-joi-farmer.webp"
     },
     "christien-tinsley": {
       "tmdbId": 61996,
-      "photoPath": "/media/people/christien-tinsley.jpg"
+      "photoPath": "/media/people/christien-tinsley.webp"
     },
     "luisa-abel": {
       "tmdbId": 1322015,
-      "photoPath": "/media/people/luisa-abel.jpg"
+      "photoPath": "/media/people/luisa-abel.webp"
     },
     "gloria-casny": {
       "tmdbId": 1409817,
@@ -1175,7 +1175,7 @@
     },
     "paul-lambert": {
       "tmdbId": 14507,
-      "photoPath": "/media/people/paul-lambert.jpg"
+      "photoPath": "/media/people/paul-lambert.webp"
     },
     "mag-sarnowska": {
       "tmdbId": 6090061,
@@ -1183,11 +1183,11 @@
     },
     "eric-barba": {
       "tmdbId": 1415487,
-      "photoPath": "/media/people/eric-barba.jpg"
+      "photoPath": "/media/people/eric-barba.webp"
     },
     "gerd-nefzer": {
       "tmdbId": 1530231,
-      "photoPath": "/media/people/gerd-nefzer.jpg"
+      "photoPath": "/media/people/gerd-nefzer.webp"
     },
     "takayuki-ueki": {
       "tmdbId": 4839776,
@@ -1199,19 +1199,19 @@
     },
     "takashi-yamazaki": {
       "tmdbId": 43652,
-      "photoPath": "/media/people/takashi-yamazaki.jpg"
+      "photoPath": "/media/people/takashi-yamazaki.webp"
     },
     "tatsuji-nojima": {
       "tmdbId": 4499989,
-      "photoPath": "/media/people/tatsuji-nojima.jpg"
+      "photoPath": "/media/people/tatsuji-nojima.webp"
     },
     "andrew-jackson": {
       "tmdbId": 62712,
-      "photoPath": "/media/people/andrew-jackson.jpg"
+      "photoPath": "/media/people/andrew-jackson.webp"
     },
     "andrew-lockley": {
       "tmdbId": 1417828,
-      "photoPath": "/media/people/andrew-lockley.jpg"
+      "photoPath": "/media/people/andrew-lockley.webp"
     },
     "giacomo-mineo": {
       "tmdbId": 2010392,
@@ -1219,7 +1219,7 @@
     },
     "scott-r-fisher": {
       "tmdbId": 1357062,
-      "photoPath": "/media/people/scott-r-fisher.jpg"
+      "photoPath": "/media/people/scott-r-fisher.webp"
     },
     "neal-scanlan": {
       "tmdbId": 1468112,
@@ -1227,7 +1227,7 @@
     },
     "chris-corbould": {
       "tmdbId": 1081073,
-      "photoPath": "/media/people/chris-corbould.jpg"
+      "photoPath": "/media/people/chris-corbould.webp"
     },
     "steve-emerson": {
       "tmdbId": 11117,
@@ -1235,7 +1235,7 @@
     },
     "guy-williams": {
       "tmdbId": 175608,
-      "photoPath": "/media/people/guy-williams.jpg"
+      "photoPath": "/media/people/guy-williams.webp"
     },
     "benoit-dubuc": {
       "tmdbId": 6724875,
@@ -1247,15 +1247,15 @@
     },
     "lee-morrison": {
       "tmdbId": 2086976,
-      "photoPath": "/media/people/lee-morrison.jpg"
+      "photoPath": "/media/people/lee-morrison.webp"
     },
     "roger-yuan": {
       "tmdbId": 2974,
-      "photoPath": "/media/people/roger-yuan.jpg"
+      "photoPath": "/media/people/roger-yuan.webp"
     },
     "kensuke-sonomura": {
       "tmdbId": 1335001,
-      "photoPath": "/media/people/kensuke-sonomura.jpg"
+      "photoPath": "/media/people/kensuke-sonomura.webp"
     },
     "dave-macomber": {
       "tmdbId": 1032029,
@@ -1263,27 +1263,27 @@
     },
     "george-cottle": {
       "tmdbId": 1081074,
-      "photoPath": "/media/people/george-cottle.jpg"
+      "photoPath": "/media/people/george-cottle.webp"
     },
     "colin-follenweider": {
       "tmdbId": 1352976,
-      "photoPath": "/media/people/colin-follenweider.jpg"
+      "photoPath": "/media/people/colin-follenweider.webp"
     },
     "marlow-warrington-mattei": {
       "tmdbId": 2151822,
-      "photoPath": "/media/people/marlow-warrington-mattei.jpg"
+      "photoPath": "/media/people/marlow-warrington-mattei.webp"
     },
     "christopher-clark-cowan": {
       "tmdbId": 3419064,
-      "photoPath": "/media/people/christopher-clark-cowan.jpg"
+      "photoPath": "/media/people/christopher-clark-cowan.webp"
     },
     "leonard-woodcock": {
       "tmdbId": 2773127,
-      "photoPath": "/media/people/leonard-woodcock.jpg"
+      "photoPath": "/media/people/leonard-woodcock.webp"
     },
     "peng-zhang": {
       "tmdbId": 1331704,
-      "photoPath": "/media/people/peng-zhang.jpg"
+      "photoPath": "/media/people/peng-zhang.webp"
     },
     "gary-clark": {
       "tmdbId": 2443989,
@@ -1291,39 +1291,39 @@
     },
     "john-carney": {
       "tmdbId": 45117,
-      "photoPath": "/media/people/john-carney.jpg"
+      "photoPath": "/media/people/john-carney.webp"
     },
     "michael-abels": {
       "tmdbId": 1761126,
-      "photoPath": "/media/people/michael-abels.jpg"
+      "photoPath": "/media/people/michael-abels.webp"
     },
     "emily-bear": {
       "tmdbId": 3877305,
-      "photoPath": "/media/people/emily-bear.jpg"
+      "photoPath": "/media/people/emily-bear.webp"
     },
     "michael-giacchino": {
       "tmdbId": 15347,
-      "photoPath": "/media/people/michael-giacchino.jpg"
+      "photoPath": "/media/people/michael-giacchino.webp"
     },
     "james-newton-howard": {
       "tmdbId": 1213,
-      "photoPath": "/media/people/james-newton-howard.jpg"
+      "photoPath": "/media/people/james-newton-howard.webp"
     },
     "henry-jackman": {
       "tmdbId": 227440,
-      "photoPath": "/media/people/henry-jackman.jpg"
+      "photoPath": "/media/people/henry-jackman.webp"
     },
     "nami-melumad": {
       "tmdbId": 2074823,
-      "photoPath": "/media/people/nami-melumad.jpg"
+      "photoPath": "/media/people/nami-melumad.webp"
     },
     "brandon-roberts": {
       "tmdbId": 1374340,
-      "photoPath": "/media/people/brandon-roberts.jpg"
+      "photoPath": "/media/people/brandon-roberts.webp"
     },
     "alan-silvestri": {
       "tmdbId": 37,
-      "photoPath": "/media/people/alan-silvestri.jpg"
+      "photoPath": "/media/people/alan-silvestri.webp"
     },
     "naoki-sato": {
       "tmdbId": 1537405,
@@ -1331,11 +1331,11 @@
     },
     "ari-balouzian": {
       "tmdbId": 1966583,
-      "photoPath": "/media/people/ari-balouzian.jpg"
+      "photoPath": "/media/people/ari-balouzian.webp"
     },
     "david-acord": {
       "tmdbId": 1235786,
-      "photoPath": "/media/people/david-acord.jpg"
+      "photoPath": "/media/people/david-acord.webp"
     },
     "margit-pfeiffer": {
       "tmdbId": 1352968,
@@ -1343,7 +1343,7 @@
     },
     "chris-scarabosio": {
       "tmdbId": 1400906,
-      "photoPath": "/media/people/chris-scarabosio.jpg"
+      "photoPath": "/media/people/chris-scarabosio.webp"
     },
     "steven-a-morrow": {
       "tmdbId": 1466245,
@@ -1355,23 +1355,23 @@
     },
     "dennis-sands": {
       "tmdbId": 1413169,
-      "photoPath": "/media/people/dennis-sands.jpg"
+      "photoPath": "/media/people/dennis-sands.webp"
     },
     "gareth-john": {
       "tmdbId": 1416947,
-      "photoPath": "/media/people/gareth-john.jpg"
+      "photoPath": "/media/people/gareth-john.webp"
     },
     "richard-king": {
       "tmdbId": 1341403,
-      "photoPath": "/media/people/richard-king.jpg"
+      "photoPath": "/media/people/richard-king.webp"
     },
     "ron-bartlett": {
       "tmdbId": 16177,
-      "photoPath": "/media/people/ron-bartlett.jpg"
+      "photoPath": "/media/people/ron-bartlett.webp"
     },
     "doug-hemphill": {
       "tmdbId": 1377220,
-      "photoPath": "/media/people/doug-hemphill.jpg"
+      "photoPath": "/media/people/doug-hemphill.webp"
     },
     "clint-bennett": {
       "tmdbId": 1364427,
@@ -1387,31 +1387,31 @@
     },
     "willie-burton": {
       "tmdbId": 1546115,
-      "photoPath": "/media/people/willie-burton.jpg"
+      "photoPath": "/media/people/willie-burton.webp"
     },
     "craig-henighan": {
       "tmdbId": 1340345,
-      "photoPath": "/media/people/craig-henighan.jpg"
+      "photoPath": "/media/people/craig-henighan.webp"
     },
     "gary-a-rizzo": {
       "tmdbId": 138618,
-      "photoPath": "/media/people/gary-a-rizzo.jpg"
+      "photoPath": "/media/people/gary-a-rizzo.webp"
     },
     "kevin-oconnell": {
       "tmdbId": 1378171,
-      "photoPath": "/media/people/kevin-oconnell.jpg"
+      "photoPath": "/media/people/kevin-oconnell.webp"
     },
     "erik-aadahl": {
       "tmdbId": 1378695,
-      "photoPath": "/media/people/erik-aadahl.jpg"
+      "photoPath": "/media/people/erik-aadahl.webp"
     },
     "ethan-van-der-ryn": {
       "tmdbId": 1378696,
-      "photoPath": "/media/people/ethan-van-der-ryn.jpg"
+      "photoPath": "/media/people/ethan-van-der-ryn.webp"
     },
     "michael-semanick": {
       "tmdbId": 1378828,
-      "photoPath": "/media/people/michael-semanick.jpg"
+      "photoPath": "/media/people/michael-semanick.webp"
     },
     "juan-peralta": {
       "tmdbId": 8166,
@@ -1419,11 +1419,11 @@
     },
     "stuart-wilson": {
       "tmdbId": 14344,
-      "photoPath": "/media/people/stuart-wilson.jpg"
+      "photoPath": "/media/people/stuart-wilson.webp"
     },
     "johnnie-burn": {
       "tmdbId": 1341735,
-      "photoPath": "/media/people/johnnie-burn.jpg"
+      "photoPath": "/media/people/johnnie-burn.webp"
     }
   }
 }

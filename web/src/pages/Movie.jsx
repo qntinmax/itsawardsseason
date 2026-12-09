@@ -39,7 +39,7 @@ export function Movie() {
     <article>
       <BackLink />
       <div className="entity">
-        <Poster src={movie.posterPath} title={movie.title} className="entity-poster" />
+        <Poster src={movie.posterPath} title={movie.title} className="entity-poster" eager />
         <div>
           <h1>
             {movie.title} {movie.year && <span className="year">{movie.year}</span>}
