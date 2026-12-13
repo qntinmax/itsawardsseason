@@ -3,6 +3,7 @@ web/node_modules/
 server/node_modules/
 web/dist/
 web/public/ballot.json
+web/public/articles.json
 server/public/
 data/ingest-report.json
 .env

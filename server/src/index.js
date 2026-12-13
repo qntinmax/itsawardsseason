@@ -74,10 +74,16 @@ const server = http.createServer((req, res) => {
     return sendFile(res, file, "public, max-age=86400");
   }
 
-  const rel = url === "/" ? "index.html" : url.replace(/^\/+/, "");
-  const file = path.resolve(publicDir, rel);
-  if (inside(publicDir, file) && fs.existsSync(file) && fs.statSync(file).isFile()) {
-    const cache = path.basename(file) === "index.html" ? "no-cache" : "public, max-age=31536000, immutable";
+  const rel = url === "/" ? "" : url.replace(/^\/+/, "").replace(/\/+$/, "");
+  const candidates = rel
+    ? [path.resolve(publicDir, rel), path.resolve(publicDir, rel, "index.html")]
+    : [path.join(publicDir, "index.html")];
+  for (const file of candidates) {
+    if (!inside(publicDir, file) || !fs.existsSync(file) || !fs.statSync(file).isFile()) continue;
+    const base = path.basename(file);
+    const cache = base === "index.html" || base === "articles.json" || base === "sitemap.xml" || base === "robots.txt"
+      ? "no-cache"
+      : "public, max-age=31536000, immutable";
     return sendFile(res, file, cache);
   }
 

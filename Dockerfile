@@ -3,6 +3,10 @@ WORKDIR /web
 COPY web/package.json ./
 RUN npm install
 COPY web/ ./
+COPY articles /articles
+COPY data /data
+COPY shared /shared
+COPY scripts /scripts
 RUN npm run build
 
 FROM node:22-alpine

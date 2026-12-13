@@ -3,6 +3,7 @@ import { useParams } from "react-router-dom";
 import { publicPath } from "../api.js";
 import { loadPerson } from "../ballot.js";
 import { BackLink } from "../components/BackLink.jsx";
+import { CompareLink } from "../components/CompareLink.jsx";
 import { Occurrences, Totals } from "./Movie.jsx";
 
 export function Person() {
@@ -51,7 +52,14 @@ export function Person() {
           </div>
         )}
         <div>
-          <h1>{person.name}</h1>
+          <div className="title-row">
+            <div>
+              <h1>{person.name}</h1>
+            </div>
+            <div>
+              <CompareLink type="person" id={person.id} />
+            </div>
+          </div>
           <Totals
             awards={person.awards}
             tallies={person.tallies}

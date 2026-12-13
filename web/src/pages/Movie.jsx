@@ -4,6 +4,7 @@ import { countLabel, formatMonthDay } from "../api.js";
 import { loadMovie } from "../ballot.js";
 import { AwardIcon } from "../awards.jsx";
 import { BackLink } from "../components/BackLink.jsx";
+import { CompareLink } from "../components/CompareLink.jsx";
 import { Poster } from "../components/Poster.jsx";
 import { SeenButton } from "../components/SeenButton.jsx";
 import { useWatched } from "../watched.js";
@@ -41,9 +42,16 @@ export function Movie() {
       <div className="entity">
         <Poster src={movie.posterPath} title={movie.title} className="entity-poster" eager />
         <div>
-          <h1>
-            {movie.title} {movie.year && <span className="year">{movie.year}</span>}
-          </h1>
+          <div className="title-row">
+            <div>
+              <h1>
+                {movie.title} {movie.year && <span className="year">{movie.year}</span>}
+              </h1>
+            </div>
+            <div>
+              <CompareLink type="movie" id={movie.id} />
+            </div>
+          </div>
           {movie.genres?.length > 0 && <p className="genres">{movie.genres.join(" · ")}</p>}
           {movie.rating != null && (
             <p className="rating">
@@ -51,7 +59,9 @@ export function Movie() {
             </p>
           )}
           {movie.synopsis && <p className="synopsis">{movie.synopsis}</p>}
-          <SeenButton on={Boolean(watched[movie.id])} onToggle={() => toggle(movie.id)} />
+          <div className="entity-actions">
+            <SeenButton on={Boolean(watched[movie.id])} onToggle={() => toggle(movie.id)} />
+          </div>
           <Totals awards={movie.awards} tallies={movie.tallies} totalNominations={movie.totalNominations} totalWins={movie.totalWins} />
         </div>
       </div>
