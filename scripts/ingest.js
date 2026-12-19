@@ -89,7 +89,13 @@ async function main() {
 
   const genreList = await tmdb("/genre/movie/list", { language: "en-US" });
   const genreNames = new Map((genreList.genres || []).map((genre) => [genre.id, genre.name]));
-  const catalog = { films: {}, persons: {} };
+  const missingOnly = process.argv.includes("--missing");
+  const catalogPath = path.join(dataDir, "catalog.json");
+  const catalog = missingOnly && fs.existsSync(catalogPath)
+    ? JSON.parse(fs.readFileSync(catalogPath, "utf8"))
+    : { films: {}, persons: {} };
+  catalog.films ||= {};
+  catalog.persons ||= {};
   const report = {
     matchedFilms: [],
     matchedPeople: [],
@@ -100,6 +106,7 @@ async function main() {
   };
 
   for (const [id, title] of films) {
+    if (missingOnly && catalog.films[id]) continue;
     try {
     const target = normalizeName(title);
     let movie = null;
@@ -142,13 +149,14 @@ async function main() {
       posterPath: saved ? `/media/posters/${id}.webp` : null,
     };
     report.matchedFilms.push(title);
-      if (report.matchedFilms.length % 10 === 0) console.log(`films ${report.matchedFilms.length}`);
+      console.log(`film ${title} (${catalog.films[id].year || "year unknown"})`);
     } catch (error) {
       report.unmatchedFilms.push(`${title} (${error.message})`);
     }
   }
 
   for (const [id, name] of persons) {
+    if (missingOnly && catalog.persons[id]) continue;
     try {
     const target = normalizeName(name);
     const overrideId = overrides.persons?.[id];
@@ -191,6 +199,8 @@ async function main() {
       `Unmatched films: ${report.unmatchedFilms.length}. Unmatched people: ${report.unmatchedPeople.length}. ` +
       `Ambiguous films: ${report.ambiguousFilms.length}. Ambiguous people: ${report.ambiguousPeople.length}.`,
   );
+  if (report.unmatchedFilms.length) console.log(`Unmatched: ${report.unmatchedFilms.join("; ")}`);
+  if (report.ambiguousFilms.length) console.log(`Ambiguous: ${report.ambiguousFilms.join("; ")}`);
   console.log("Wrote data/catalog.json and data/ingest-report.json. Restart the web container to load them.");
 }
 

@@ -59,17 +59,25 @@ function parseExplainer(file) {
   };
 }
 
+function shortlistCount(n) {
+  return `${n} shortlist ${n === 1 ? "place" : "places"}`;
+}
+
 function filmArticle(film, awards) {
   const awardById = new Map(awards.map((award) => [award.id, award]));
+  const nominated = film.nominations.filter((nomination) => !nomination.shortlist);
+  const shortlisted = film.nominations.filter((nomination) => nomination.shortlist);
   const groups = [];
   for (const award of awards) {
-    const rows = film.nominations.filter((nomination) => nomination.awardId === award.id);
+    const rows = nominated.filter((nomination) => nomination.awardId === award.id);
     if (rows.length) groups.push({ award, rows });
   }
   const split = groups.map((group) => `${count(group.rows.length, "nomination")} at the ${group.award.name}`);
   const across = split.length === 1 ? split[0] : `${split.slice(0, -1).join(", ")} and ${split.at(-1)}`;
-  const title = `How many nominations does ${film.title} have?`;
-  const lines = film.nominations.map((nomination) => {
+  const title = nominated.length
+    ? `How many nominations does ${film.title} have?`
+    : `Is ${film.title} on the Oscar shortlist?`;
+  const lines = nominated.map((nomination) => {
     const award = awardById.get(nomination.awardId);
     const people = nomination.people.map((person) => link(`/person/${person.id}`, person.name)).join(", ");
     const category = link(`/?award=${nomination.awardId}&category=${nomination.categoryId}`, nomination.category);
@@ -77,15 +85,14 @@ function filmArticle(film, awards) {
     const winner = nomination.isWinner ? " Winner." : "";
     return `<li>${esc(award.shortName)} · ${category}${people ? `: ${people}` : ""}${detail}${winner}</li>`;
   });
-  return {
-    slug: `how-many-nominations-does-${film.id}-have`,
-    kind: "film",
-    title,
-    description: `${film.title} has ${count(film.totalNominations, "nomination")} this season: ${across}.`,
-    kicker: film.title,
-    featured: false,
-    order: 0,
-    topics: [
+  const shortlistLines = shortlisted.map((nomination) => {
+    const award = awardById.get(nomination.awardId);
+    const category = link(`/?award=${nomination.awardId}&category=${nomination.categoryId}`, nomination.category);
+    const detail = nomination.detail ? ` <em>${esc(nomination.detail)}</em>` : "";
+    return `<li>${esc(award.shortName)} · ${category}${detail}</li>`;
+  });
+  const topics = nominated.length
+    ? [
       {
         id: "total",
         question: title,
@@ -101,7 +108,32 @@ function filmArticle(film, awards) {
         question: "Which categories, and who is named?",
         html: `<ul>${lines.join("")}</ul>`,
       },
-    ],
+    ]
+    : [
+      {
+        id: "total",
+        question: title,
+        html: `<p><strong>${esc(film.title)}</strong> has <strong>0 nominations</strong> this season. Official Oscar nominations are announced 21 January 2027. Open ${link(`/movie/${film.id}`, film.title)} for the poster, the synopsis, and every ballot line.</p>`,
+      },
+    ];
+  if (shortlisted.length) {
+    topics.push({
+      id: "shortlist",
+      question: `Is ${film.title} on the Oscar shortlist?`,
+      html: `<p>Yes. <strong>${esc(film.title)}</strong> has <strong>${shortlistCount(shortlisted.length)}</strong> on the Academy shortlists announced 15 December 2026. Those places are not nominations. Official Oscar nominations are announced 21 January 2027.</p><ul>${shortlistLines.join("")}</ul>`,
+    });
+  }
+  return {
+    slug: nominated.length ? `how-many-nominations-does-${film.id}-have` : `is-${film.id}-on-the-oscar-shortlist`,
+    kind: "film",
+    title,
+    description: nominated.length
+      ? `${film.title} has ${count(film.totalNominations, "nomination")} this season: ${across}.${shortlisted.length ? ` It also has ${shortlistCount(shortlisted.length)}, which are not nominations.` : ""}`
+      : `${film.title} has ${shortlistCount(shortlisted.length)} on the Academy shortlists. Those are not nominations. Official Oscar nominations are announced 21 January 2027.`,
+    kicker: film.title,
+    featured: false,
+    order: 0,
+    topics,
   };
 }
 
@@ -308,7 +340,7 @@ function equivalentTopic(category, award, categories, awardById, liveIds) {
       ? `<p>The closest ${links.length === 1 ? "equivalent" : "equivalents"} on this site: ${joinWords(links)}.</p>`
       : "";
     const oscar = related.oscar
-      ? `<p>The Academy’s usual ${related.oscar.includes(" and ") ? "names are" : "name for this prize is"} ${esc(related.oscar)}. Those Oscar nominees are not on this site yet.</p>`
+      ? `<p>The Academy’s usual ${related.oscar.includes(" and ") ? "names are" : "name for this prize is"} ${esc(related.oscar)}. Official Oscar nominations are announced 21 January 2027. Any Oscar shortlist on this site is not a nomination.</p>`
       : "";
     html = `<p>${related.note} This page is the <strong>${esc(related.plain)}</strong> list at the ${esc(award.name)}.</p>${closest}${oscar}`;
   }
@@ -447,15 +479,16 @@ if (explainers.filter((article) => article.featured).length !== 1) {
 
 const ballot = buildBallot(path.join(root, "data"));
 const awardById = new Map(ballot.awards.map((award) => [award.id, award]));
-const liveIds = new Set(ballot.films.flatMap((film) => film.nominations.map((nomination) => nomination.categoryId)));
+const liveIds = new Set(ballot.films.flatMap((film) => film.nominations.filter((nomination) => !nomination.shortlist).map((nomination) => nomination.categoryId)));
 const films = ballot.films
-  .filter((film) => film.totalNominations > 0)
+  .filter((film) => film.totalNominations > 0 || film.nominations.some((nomination) => nomination.shortlist))
   .map((film) => filmArticle(film, ballot.awards));
 const people = ballot.people
   .map((person) => personArticle(person))
   .filter(Boolean)
   .sort((a, b) => a.title.localeCompare(b.title));
 const categories = ballot.categories
+  .filter((category) => !category.shortlist)
   .map((category) => categoryArticle(category, awardById.get(category.awardId), ballot.films, ballot.categories, awardById, liveIds))
   .filter(Boolean)
   .sort((a, b) => a.kicker.localeCompare(b.kicker) || a.title.localeCompare(b.title));

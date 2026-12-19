@@ -13,7 +13,8 @@ const port = Number(process.env.PORT || 80);
 
 const ballot = buildBallot(dataDir);
 const ballotJson = JSON.stringify(ballot);
-const nominationCount = ballot.films.reduce((sum, film) => sum + film.nominations.length, 0);
+const nominationCount = ballot.films.reduce((sum, film) => sum + film.nominations.filter((row) => !row.shortlist).length, 0);
+const shortlistCount = ballot.films.reduce((sum, film) => sum + film.nominations.filter((row) => row.shortlist).length, 0);
 
 const types = {
   ".html": "text/html; charset=utf-8",
@@ -95,7 +96,7 @@ const server = http.createServer((req, res) => {
 
 server.listen(port, "0.0.0.0", () => {
   console.log(
-    `ballot ready: ${ballot.awards.length} awards, ${ballot.films.length} films, ${ballot.people.length} people, ${nominationCount} nominations`,
+    `ballot ready: ${ballot.awards.length} awards, ${ballot.films.length} films, ${ballot.people.length} people, ${nominationCount} nominations, ${shortlistCount} shortlist places`,
   );
   console.log(`listening on ${port}`);
 });

@@ -642,6 +642,974 @@
       "rating": 7.5,
       "ratingSource": "tmdb",
       "posterPath": "/media/posters/tuner.webp"
+    },
+    "because-today-is-saturday": {
+      "tmdbId": 1516110,
+      "year": 2025,
+      "synopsis": "A woman wakes up early because she wants to give herself a gift: time. But each spark of inspiration is cut short by household responsibilities that demand her attention, the children, the laundry, the meals. The mental load of these tasks becomes unbearable, and she reaches a breaking point.",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "rating": 7.3,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/because-today-is-saturday.webp"
+    },
+    "daughters-of-the-late-colonel": {
+      "tmdbId": 1660299,
+      "year": 2026,
+      "synopsis": "After the death of their ill-tempered and controlling father, two middle-aged sisters find themselves at a loss.  An unexpected visitor sparks the courage in them to begin their lives anew.. ‘Daughters of the Late Colonel’ is a merry, rude, and lyrical, animated adaptation of the modernist short story of the same name, written by Katherine Mansfield in 1920.",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "History"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/daughters-of-the-late-colonel.webp"
+    },
+    "18-months": {
+      "tmdbId": 1515713,
+      "year": 2026,
+      "synopsis": "The powerful true story of Pete and Dan — a gay couple who found an abandoned baby in a New York subway and spent the next 18 months fighting to legally adopt him.",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/18-months.webp"
+    },
+    "the-end": {
+      "tmdbId": 1472669,
+      "year": 2026,
+      "synopsis": "A stop-motion doomsday comedy, in which airport-bound creatures wait out the impending apocalypse.",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama",
+        "Mystery"
+      ],
+      "rating": 8.3,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/the-end.webp"
+    },
+    "gauze": {
+      "tmdbId": 1576988,
+      "year": 2025,
+      "synopsis": "14-year-old Zain, a Palestinian swimming champion, faces war and man-made famine. He becomes the sole caregiver to his little brother. When aid drops into the sea, desperate for food, Zain is forced to swim - not for passion, but for survival.",
+      "genres": [
+        "War",
+        "Animation",
+        "Drama"
+      ],
+      "rating": 9,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/gauze.webp"
+    },
+    "god-is-shy": {
+      "tmdbId": 1470480,
+      "year": 2026,
+      "synopsis": "During a train ride, Ariel and Paul pass the time sketching their deepest fears. Their game takes an unexpected turn when Gilda, a mysterious passenger, intrudes on their exchange. Yet, her relationship with fear seems far less innocent than their playful drawings.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Fantasy",
+        "Horror",
+        "Drama"
+      ],
+      "rating": 8.7,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/god-is-shy.webp"
+    },
+    "living-with-a-visionary": {
+      "tmdbId": 1610538,
+      "year": 2026,
+      "synopsis": "After 50 years of marriage, John must care for his wife while learning to live alongside her vivid hallucinations.",
+      "genres": [
+        "Animation"
+      ],
+      "rating": 2,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/living-with-a-visionary.webp"
+    },
+    "paper-trail": {
+      "tmdbId": 1598822,
+      "year": 2026,
+      "synopsis": "A life, seen through paper.",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "rating": 7.9,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/paper-trail.webp"
+    },
+    "the-undying-pain-of-existence": {
+      "tmdbId": 1491953,
+      "year": 2026,
+      "synopsis": "A nude model is posing with statuesque stillness for an elite drawing class – until an unfortunate mosquito bite challenges his self-control. Driven to madness by the itch, he’s caught between the ruthless demand for perfection and his most unhinged, animalistic impulses.",
+      "genres": [
+        "Comedy",
+        "Animation"
+      ],
+      "rating": 6.5,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/the-undying-pain-of-existence.webp"
+    },
+    "when-the-sea-was-calm": {
+      "tmdbId": 1714924,
+      "year": 2026,
+      "synopsis": "On the eve of war in 1992, Sokhumi, a 13-year-old boy, experiences his first love. When violence forces the girl to flee, childhood ends. Decades later, he returns to the ruined city, chasing a summer that can never return.",
+      "genres": [
+        "Animation"
+      ],
+      "rating": 7.5,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/when-the-sea-was-calm.webp"
+    },
+    "clarissa": {
+      "tmdbId": 1630464,
+      "year": 2026,
+      "synopsis": "Across a single day in Lagos, Clarissa prepares to host a high society party at her home, as her complicated past begins to consume her, in the form of now-distant friends and loves from her youth. Simultaneously, Septimus, a young soldier, is haunted by his own memories of the horrors he has witnessed and endured. As perspectives traverse past and present, across the bourgeois and those too easily forgotten by society, a delicate portrait of contemporary Nigeria emerges.",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 8,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/clarissa.webp"
+    },
+    "the-bride": {
+      "tmdbId": 1159831,
+      "year": 2026,
+      "synopsis": "A lonely Frankenstein travels to 1930s Chicago to ask groundbreaking scientist Dr. Euphronious to create a companion for him. The two revive a murdered young woman and The Bride is born. But what ensues is beyond what either of them imagined.",
+      "genres": [
+        "Science Fiction",
+        "Horror",
+        "Fantasy"
+      ],
+      "rating": 6,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/the-bride.webp"
+    },
+    "paper-tiger": {
+      "tmdbId": 1381273,
+      "year": 2026,
+      "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "rating": 7,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/paper-tiger.webp"
+    },
+    "queen-at-sea": {
+      "tmdbId": 1021848,
+      "year": 2026,
+      "synopsis": "As advanced dementia erodes an older woman's ability to communicate her inner life, her husband and daughter struggle to act in her best interests, navigating love and the fragile boundaries between care, protection and autonomy.",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.5,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/queen-at-sea.webp"
+    },
+    "werwulf": {
+      "tmdbId": 1421903,
+      "year": 2026,
+      "synopsis": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "rating": 8,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/werwulf.webp"
+    },
+    "your-mother-your-mother-your-mother": {
+      "tmdbId": 1437396,
+      "year": 2026,
+      "synopsis": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him – and the beliefs threatening to unravel within.",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "rating": 6.5,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/your-mother-your-mother-your-mother.webp"
+    },
+    "american-doctor": {
+      "tmdbId": 1596332,
+      "year": 2026,
+      "synopsis": "United by a shared oath to save lives, three American doctors—Palestinian, Jewish, and Zoroastrian—work in a besieged hospital in Gaza in the middle of a genocide comitted by Israel, and return to the United States to fight for the patients and colleagues they left behind.",
+      "genres": [
+        "Documentary",
+        "War"
+      ],
+      "rating": 8.5,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/american-doctor.webp"
+    },
+    "ask-e-jean": {
+      "tmdbId": 1535470,
+      "year": 2026,
+      "synopsis": "The thrilling story of E. Jean Carroll’s life, from her early days as Miss Cheerleader USA to her rise as a trailblazing journalist, author, and beloved advice columnist. Carroll broke barriers as the first female editor at Esquire, Playboy, and Outside, helping to redefine women’s roles in media with her sharp wit and fearless voice. In recent years, she reignited public discourse by standing up to power, becoming the only woman to beat Donald Trump twice in court, and sparking a national conversation about truth, accountability, and resilience. A portrait of an indomitable woman who proved it’s never too late to reclaim your voice, rewrite your story, and change the world.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 8.8,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/ask-e-jean.webp"
+    },
+    "the-bend-in-the-river": {
+      "tmdbId": 1532787,
+      "year": 2025,
+      "synopsis": "Filming five friends for nearly fifty-years—first as free-spirited guides on the Colorado River—director Robb Moss now finds the group in their seventies grappling with the choices they’ve made as individuals and as a generation. The film interweaves moments from the distant past with those of the recent present, exploring the inexorable flow of aging and the unfinished project of living.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 6,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/the-bend-in-the-river.webp"
+    },
+    "birds-of-war": {
+      "tmdbId": 1596322,
+      "year": 2026,
+      "synopsis": "The love story of a London-based Lebanese journalist and a Syrian activist and cameraman as told through 13 years of personal archives across revolutions, war, and exile.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 9,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/birds-of-war.webp"
+    },
+    "14th": {
+      "tmdbId": 1732479,
+      "year": 2026,
+      "synopsis": "Revolves around the equal protection and citizenship-focused 14th amendment, which was ratified in 1868 in the turbulent era of Reconstruction and has been a contentious part of the American body politic ever since.",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "rating": 5.9,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/14th.webp"
+    },
+    "a-fox-under-a-pink-moon": {
+      "tmdbId": 951018,
+      "year": 2026,
+      "synopsis": "At just 16, Soraya is already creating stunning drawings and sculptures that are as beautiful as they are dark. This strong-willed Afghan sculptor and illustrator has been trying for five years to escape Iran and join her mother in Austria.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/a-fox-under-a-pink-moon.webp"
+    },
+    "musk": {
+      "tmdbId": 1096228,
+      "year": 2026,
+      "synopsis": "An incisive look behind the legend of Elon Musk, the world's most heralded \"inventor-entrepreneur\" who has enormous influence on the world in which we all live.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 6.8,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/musk.webp"
+    },
+    "naza": {
+      "tmdbId": 1755291,
+      "year": 2026,
+      "synopsis": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 8,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/naza.webp"
+    },
+    "once-upon-a-time-in-harlem": {
+      "tmdbId": 1596300,
+      "year": 2026,
+      "synopsis": "A decade after his death, genre-defying filmmaker William Greaves has one last trick up his sleeve with what he considered the most important event he captured on film: a 1972 party he engineered with the living luminaries of the Harlem Renaissance.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 7,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/once-upon-a-time-in-harlem.webp"
+    },
+    "rehearsals-for-a-revolution": {
+      "tmdbId": 1666864,
+      "year": 2026,
+      "synopsis": "Through five portraits of relatives and mentors, five expressions of resistance, Pegah Ahangarani sketches her life story. Drawing from personal archives, home videos, street protests footage, newspapers, and recorded voices, she retraces more than 40 years of Iran’s history. From the early days of 1979, until the war that began in 2026, she pieces together intimate and collective memories, forming the portrait of a country shaped by political repression and in constant hope for a revolution.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 7.5,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/rehearsals-for-a-revolution.webp"
+    },
+    "remake": {
+      "tmdbId": 1329909,
+      "year": 2026,
+      "synopsis": "The death of his son causes McElwee, an autobiographical filmmaker, to look back on his life’s work. He eventually turns to his archive of home movies. To what extent did his camera affect their relationship when Adrian was alive? To what extent does it define that relationship now that he is gone? Meanwhile, an effort to adapt McElwee’s first feature, Sherman’s March, into a work of fiction lurches along, giving the filmmaker another perspective from which to meditate on movie making and mortality.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 6.7,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/remake.webp"
+    },
+    "steal-this-story-please": {
+      "tmdbId": 1492865,
+      "year": 2026,
+      "synopsis": "New York-based independent investigative journalist Amy Goodman has been reporting from hotspots around the world for decades: from East Timor to Morocco, Nigeria, and Gaza, and closer to home during 9/11 and the Iraq War. Goodman and a small group of colleagues present the daily online, TV, and radio news program Democracy Now!, which has been on the air since 1996 with no government funding, thanks to contributions from donors, foundations, and news consumers.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 6.5,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/steal-this-story-please.webp"
+    },
+    "to-hold-a-mountain": {
+      "tmdbId": 1596276,
+      "year": 2026,
+      "synopsis": "In the remote highlands of Montenegro, a shepherd mother and daughter proudly defend their ancestral mountain from the threat of becoming a NATO military training ground, stirring memories of the violence that shattered their family.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/to-hold-a-mountain.webp"
+    },
+    "allies-in-exile": {
+      "tmdbId": 1599915,
+      "year": 2026,
+      "synopsis": "For 14 years, Syrian filmmakers Hasan Kattan and Fadi Al-Halabi have journeyed together through war and storytelling. Their bond was forged on the frontlines of revolution where their cameras recorded terror and hope, laughter and heartbreak – moments that defined a generation. Years later, their story takes an unexpected turn. Confined inside a UK asylum hotel, Hasan and Fadi document a new chapter shaped not by bombs, but by waiting, bureaucracy, and exile.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/allies-in-exile.webp"
+    },
+    "the-baddest-speechwriter-of-all": {
+      "tmdbId": 1601652,
+      "year": 2026,
+      "synopsis": "Clarence B. Jones, Martin Luther King Jr.'s lawyer and speechwriter, reflects on his sacrifices for activism and the surprising truths of making history.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 6.8,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/the-baddest-speechwriter-of-all.webp"
+    },
+    "the-boys-and-the-bees": {
+      "tmdbId": 1531169,
+      "year": 2025,
+      "synopsis": "Traces a family’s journey toward freedom, nurturing their bees and their young sons amid Georgia’s shifting seasons while they learn to care for the land that sustains them.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/the-boys-and-the-bees.webp"
+    },
+    "a-derailment": {
+      "tmdbId": 1616409,
+      "year": 2026,
+      "synopsis": "At 8:55 PM on February 3, 2023, a freight train carrying hazardous materials derailed in East Palestine, Ohio. Told entirely through found footage and news archive, A DERAILMENT puts you in the center of disaster. As local news coverage and publicly circulated footage unfold in real time, the film reveals not only the immediate catastrophe but the deepening crisis that followed, raising urgent questions about oversight, accountability, and the failures that allowed it to escalate.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/a-derailment.webp"
+    },
+    "free-joan-little": {
+      "tmdbId": 1559835,
+      "year": 2025,
+      "synopsis": "Free Joan Little tells the story of the 1975 groundbreaking case of Joan Little, who was the first woman in U.S. history to be acquitted for using deadly force to resist sexual assault. At 20 years old, Joan (pronounced Jo-Ann) Little was incarcerated in North Carolina when she killed a white jailer she said tried to rape her. Her trial drew international attention, becoming a rallying point for civil rights, women’s rights and prison reform. The case brought together activists, including Angela Davis and Rosa Parks, and catalyzed an international conversation about sexual assault and racial justice that has reverberations to this day. With rare archival footage, contemporary interviews and the folk anthem that carried her cause, Free Joan Little captures the spirit of resistance that made history. The film features Oscar-nominated actress Danielle Brooks (The Color Purple) as the voice of Joan.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/free-joan-little.webp"
+    },
+    "a-month-in-minnesota": {
+      "tmdbId": 1770988,
+      "year": 2026,
+      "synopsis": "Confronted with a violent federal invasion, ordinary citizens find extraordinary ways to resist and show the world the power of ”neighboring.”",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/a-month-in-minnesota.webp"
+    },
+    "one-last-order": {
+      "tmdbId": 1655112,
+      "year": 2026,
+      "synopsis": "A Gainesville, Florida icon who built a 37-year legacy of joy from a burger drive-thru discovers how much she meant to her community.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 6.3,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/one-last-order.webp"
+    },
+    "an-open-field": {
+      "tmdbId": 1567975,
+      "year": 2025,
+      "synopsis": "Teboho Edkins and his father journey to Ethiopia, joining a community in mourning both his brother and victims of a plane crash.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 7.8,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/an-open-field.webp"
+    },
+    "outposts-nothing-here-is-yours": {
+      "tmdbId": 1774513,
+      "year": 2026,
+      "synopsis": "Outposts have become a major tool for taking control of land in the occupied West Bank and displacing Palestinian communities. These communities face escalating daily violence, threats and when they simply can’t take it anymore – displacement. Over 60 Palestinian communities have been displaced since October 7. Israeli activists come in daily shifts, armed only with their phones, to document, confront settlers, and stand in solidarity as the Palestinian communities struggle to remain on their land.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/outposts-nothing-here-is-yours.webp"
+    },
+    "some-kind-of-refuge": {
+      "tmdbId": 1614234,
+      "year": 2026,
+      "synopsis": "On the shifting edge of the Mississippi River in New Orleans, the spirit of a fading outsider community endures through its two oldest residents.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/some-kind-of-refuge.webp"
+    },
+    "the-tuners": {
+      "tmdbId": 1651169,
+      "year": 2026,
+      "synopsis": "In the shadows of the world's most important piano competition, a group of expert tuners spend a month vying to achieve the perfect pitch so that the champion pianist will win on their instrument.",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "rating": 10,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/the-tuners.webp"
+    },
+    "water-cooler": {
+      "tmdbId": 1691055,
+      "year": 2026,
+      "synopsis": "The Trump administration has turned immigration courts into deportation traps. As ICE agents wait to arrest their targets outside of courtrooms, their banal conversations clash with the severity of their actions. Filmed in New York's Federal Plaza from November 2025 through January 2026, this documentary short captures the virulent callousness of ICE agents detaining migrants simply trying to stay in the United States legally.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/water-cooler.webp"
+    },
+    "adult-supervision": {
+      "tmdbId": 1461432,
+      "year": 2026,
+      "synopsis": "Three fathers accompany their teenage daughters on a school trip to a remote island. What begins as a peaceful getaway soon turns into a series of unexpected problems. Each father has a different approach to parenting, influenced by his own past experiences, and their conflicting views create tension among them. As the situation becomes increasingly difficult to control, memories of their past return and force them to confront their mistakes and shortcomings. The trip ultimately leaves them questioning who is really in control.",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "rating": 6.5,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/adult-supervision.webp"
+    },
+    "benimana": {
+      "tmdbId": 1405200,
+      "year": 2026,
+      "synopsis": "Rwanda, 2012. The country is emerging from an era of silence after the 1994 Tutsi genocide, and people's courts are being set up with the aim of bringing justice and reconciliation. Veneranda, a survivor, is convinced of the need for these trials. Despite pressures, she organises discussion sessions between victims and the families of the executioners. Therapy for some, an act of betrayal for others, these testimonial sessions revive and reveal the traumas that each of them try to overcome, in their own way. The wounds of Veneranda's past are exposed again when she learns of her daughter's unexpected pregnancy and the identity of the father. Veneranda has to face her own contradictions and the dark parts of her past.",
+      "genres": [
+        "Drama"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/benimana.webp"
+    },
+    "coward": {
+      "tmdbId": 1437981,
+      "year": 2026,
+      "synopsis": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
+      "genres": [
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "rating": 7.5,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/coward.webp"
+    },
+    "the-dreamed-adventure": {
+      "tmdbId": 1013822,
+      "year": 2026,
+      "synopsis": "Journeying home to the Bulgarian hinterlands on the border of Turkey and Greece, Saïd seeks out a fuel-smuggling deal with a small-time crook, attracting the attention of Iliya, the local kingpin. Sensing danger, Saïd enlists the help of one-time romantic interest Veska, an archaeologist who years earlier had fallen in with the swindlers and operators of the post-Communist era. But when Saïd goes missing, Veska takes over the smuggling operation, deftly moving among the thunderous, posturing men and coming-face-to-face with the underworld that shaped her past.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "rating": 6.1,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/the-dreamed-adventure.webp"
+    },
+    "filipinana": {
+      "tmdbId": 1417935,
+      "year": 2026,
+      "synopsis": "While working at an elite country club outside Manila, a 17-year-old Ilocana attendant uncovers the violent truths of her workplace, her country, and her own past after attempting to return a lost golf club to the club's president.",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "rating": 5.7,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/filipinana.webp"
+    },
+    "once-upon-a-time-in-the-middle-east": {
+      "tmdbId": 1391021,
+      "year": 2026,
+      "synopsis": "Seeking a fresh start, chef Xu Fu travels to the Middle East to support his family and repay his debts. Alongside restaurant manager Ma Junsheng, he transforms the struggling Dragon Restaurant into a thriving business. But when war engulfs the city, their hard-won success is shattered and the restaurant becomes a refuge for those caught in the conflict. As danger closes in, Xu Fu must risk everything to protect his newfound community and preserve a small beacon of hope amid the devastation.",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "rating": 8.6,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/once-upon-a-time-in-the-middle-east.webp"
+    },
+    "woman-unknown": {
+      "tmdbId": 1511780,
+      "year": 2027,
+      "synopsis": "Marie, a former housekeeper, plans an extravagant dinner party for her engagement to the household's patriarch. As preparations unfold, hidden aspects of her past begin to surface, threatening to disrupt the celebration.",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/woman-unknown.webp"
+    },
+    "agapito": {
+      "tmdbId": 1471256,
+      "year": 2025,
+      "synopsis": "It's the last day of the month. Bowlers flock to the lanes of a bowling alley that has seen better days. Mira, the bowling alley's manager, decides to close early. She's awaiting the arrival of a special visitor.",
+      "genres": [
+        "Drama"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/agapito.webp"
+    },
+    "callback": {
+      "tmdbId": 1598866,
+      "year": 2026,
+      "synopsis": "Max arrives home to find that his boyfriend has booked a callback. All hell breaks loose.",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 8,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/callback.webp"
+    },
+    "close-your-eyes-hind": {
+      "tmdbId": 1533380,
+      "year": 2025,
+      "synopsis": "In the midst of the war in Gaza, 5-year-old Hind Rajab and her family seek safety. To escape reality, they dance to loud music in the car. Their flight is abruptly stopped by an Israeli tank that opens fire without warning.  Trapped in the car, surrounded by tanks, the girls try to hold on. They comfort each other and dream out loud about a future that seems increasingly distant. They keep in touch with the emergency services, who promise to rescue them as soon as the army gives permission. What began as a search for safety ends in a tragedy that exposes the core of the war.",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "rating": 9,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/close-your-eyes-hind.webp"
+    },
+    "the-dragon-letter": {
+      "tmdbId": 1747879,
+      "year": null,
+      "synopsis": "In a strict Ladakhi boarding school, a shy ten-year-old boy struggles to write a sponsor's letter—until his attempt reveals a truth no perfect letter could express.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/the-dragon-letter.webp"
+    },
+    "a-family-woman": {
+      "tmdbId": 1738589,
+      "year": 2025,
+      "synopsis": "Suzanne comes to realize that she has come out on top of her divorce when she’s asked to do her ex-husband a favor: She helps babysit the three-year-old daughter that he fathered with the woman he left Suzanne for.",
+      "genres": [
+        "Drama"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/a-family-woman.webp"
+    },
+    "flesh-impact": {
+      "tmdbId": 1731500,
+      "year": 2026,
+      "synopsis": "A mysterious old woman auditions for a play at a small blackbox theater in New York City. As she describes her qualifications and her acting experience, secrets about her identity and the misconceptions about her life bubble to the surface.",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 4.9,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/flesh-impact.webp"
+    },
+    "for-the-opponents": {
+      "tmdbId": 1455661,
+      "year": 2026,
+      "synopsis": "In the tough neighborhood of Tepito, a boy faces the great Mexican dream: becoming a boxing champion.",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 6,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/for-the-opponents.webp"
+    },
+    "getar-hero": {
+      "tmdbId": 1702555,
+      "year": 2026,
+      "synopsis": "A down-on-his-luck cowboy roams Bombay's neon night in this lyrical, urban Western.",
+      "genres": [
+        "Drama"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/getar-hero.webp"
+    },
+    "i-will-be-alright": {
+      "tmdbId": 1749615,
+      "year": 2026,
+      "synopsis": "A young girl, having fled the regime of Iran, disguises herself as a Statue of Liberty to earn a few coins.",
+      "genres": [],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/i-will-be-alright.webp"
+    },
+    "jazz-infernal": {
+      "tmdbId": 1529981,
+      "year": 2025,
+      "synopsis": "Koffi, a young Ivorian trumpeter, arrives in Montréal with nothing but the legacy of his father to guide him. Lost between the city’s noise and the silence of his past, he must confront his roots to finally find his voice.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 8,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/jazz-infernal.webp"
+    },
+    "kiloran-bay": {
+      "tmdbId": 1637858,
+      "year": 2026,
+      "synopsis": "Kiloran Bay is written and directed by Michael Bruce: A musical short film starring Alan Cumming and Jack Wolfe. After decades away, a gay man returns home to Scotland to attend a traditional wedding and faces a past he spent a lifetime avoiding.",
+      "genres": [
+        "Drama"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/kiloran-bay.webp"
+    },
+    "trio": {
+      "tmdbId": 1699782,
+      "year": 2026,
+      "synopsis": "A man is trying to find his place amongst friends",
+      "genres": [
+        "Comedy"
+      ],
+      "rating": 8,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/trio.webp"
+    },
+    "we-were-here": {
+      "tmdbId": 1529360,
+      "year": 2026,
+      "synopsis": "In a crumbling Indian town, three retired men stage a protest against machines taking over human jobs, by pretending to be household appliances.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/we-were-here.webp"
+    },
+    "ebenezer": {
+      "tmdbId": 1567605,
+      "year": 2026,
+      "synopsis": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "genres": [
+        "Fantasy",
+        "Comedy"
+      ],
+      "rating": 7.5,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/ebenezer.webp"
+    },
+    "the-eyes-of-ghana": {
+      "tmdbId": 1525208,
+      "year": 2026,
+      "synopsis": "93-year-old documentarian Chris Hesse—personal cinematographer to forgotten African icon Kwame Nkrumah—races against blindness and time to rescue and repatriate a secret trove of over 1,300 films that captured the birth of African independence in the fifties and sixties. Yet unseen by the public, these films may not only rewrite Ghanaian and African history—but world history itself.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 7,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/the-eyes-of-ghana.webp"
+    },
+    "tenzing": {
+      "tmdbId": 1288069,
+      "year": 2026,
+      "synopsis": "A determined man embarks on a high-stakes quest—and defies seemingly impossible odds—to fulfill his dream of being the first to reach the summit of Mount Everest.",
+      "genres": [
+        "Drama",
+        "History",
+        "Adventure"
+      ],
+      "rating": 8.1,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/tenzing.webp"
+    },
+    "by-any-means": {
+      "tmdbId": 1380417,
+      "year": 2026,
+      "synopsis": "In 1960s Mississippi, a young Black FBI agent is forced to partner with a notorious mafia hitman to investigate a wave of brutal civil rights murders.",
+      "genres": [
+        "Crime",
+        "History",
+        "Thriller"
+      ],
+      "rating": 6.8,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/by-any-means.webp"
+    },
+    "the-devil-wears-prada-2": {
+      "tmdbId": 1314481,
+      "year": 2026,
+      "synopsis": "Andy Sachs returns to Runway as Miranda Priestly navigates a new media landscape and Runway's position within. The duo reconnect with former assistant Emily Charlton, now the head of a luxury brand that possesses funding which could ensure Runway's survival.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 7,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/the-devil-wears-prada-2.webp"
+    },
+    "gregg-allman-the-music-of-my-soul": {
+      "tmdbId": 1679751,
+      "year": 2026,
+      "synopsis": "This visionary music documentary traces the turbulent, transcendent life of Gregg Allman — from a childhood ruptured by his father’s murder to the soulful emergence that reshaped American music. Through archival recordings, candid interviews, and electric performances, the film follows Gregg’s musical awakening amid the blues he worshipped, the creation of the Allman Brothers Band with his brother.",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/gregg-allman-the-music-of-my-soul.webp"
+    },
+    "the-hunger-games-sunrise-on-the-reaping": {
+      "tmdbId": 1300968,
+      "year": 2026,
+      "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 7.6,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/the-hunger-games-sunrise-on-the-reaping.webp"
+    },
+    "linda-perry-let-it-die-here": {
+      "tmdbId": 1276220,
+      "year": 2024,
+      "synopsis": "A documentary that explores the life of pioneering songwriter and producer Linda Perry in this intimate and revealing journey. It’s a story of the strength and resilience of a gifted artist, daughter and mother who is finally able to embark on a search to find her voice.",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/linda-perry-let-it-die-here.webp"
+    },
+    "maserati-the-brothers": {
+      "tmdbId": 1096831,
+      "year": 2026,
+      "synopsis": "Chronicles the Maserati family's journey, from its founding in 1914 to becoming a renowned Italian luxury car manufacturer, alongside rivals Ferrari and Lamborghini.",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "rating": 3,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/maserati-the-brothers.webp"
+    },
+    "heart-of-the-beast": {
+      "tmdbId": 1263337,
+      "year": 2026,
+      "synopsis": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+      "genres": [
+        "Adventure",
+        "Thriller"
+      ],
+      "rating": 7.9,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/heart-of-the-beast.webp"
+    },
+    "apart": {
+      "tmdbId": 1700758,
+      "year": 2026,
+      "synopsis": "In apartheid South Africa, a forbidden friendship between two boys is tested by a life-saving act that forces them to confront the hate dividing their world.",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/apart.webp"
+    },
+    "danse-macabre": {
+      "tmdbId": 1660295,
+      "year": 2026,
+      "synopsis": "An apocalyptic nightmare about war and destruction, set to the Allegro from Shostakovich' 10th symphony.",
+      "genres": [
+        "Animation",
+        "Horror",
+        "Music",
+        "War"
+      ],
+      "rating": 4.9,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/danse-macabre.webp"
+    },
+    "pigeons": {
+      "tmdbId": 1688198,
+      "year": 2026,
+      "synopsis": "In a world that keeps changing, PIGEONS follows a carrier pigeon who loses his job the day a telephone is installed in his owner’s home. Searching for food, shelter, and purpose, the film explores freedom, progress, and what gets lost along the way.",
+      "genres": [
+        "Animation"
+      ],
+      "rating": 6,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/pigeons.webp"
+    },
+    "please": {
+      "tmdbId": 1660526,
+      "year": 2026,
+      "synopsis": "An exploration of humankind’s desire to love and be loved in a world that preaches self-control, revealing the vulnerable sides that people try to hide.",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 7.7,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/please.webp"
+    },
+    "saba": {
+      "tmdbId": 1700766,
+      "year": 2026,
+      "synopsis": "In an abstract and symbolic world where gravity is reversed, a unique bond forms between a grandfather and his grandson. As Saba, the grandfather guides the boy through this surreal reality, a violent storm strikes, tearing one of the ropes anchoring their home - and with it, their life together. After suffering a devastating loss of Saba, the boy embarks on an emotional journey in search of closure. Through a stylized and poetic visual language, the film explores life's fundamental questions: the paths we take, separation from those we love, and the endless effort to find closure, reconcile loss, and move forward.",
+      "genres": [
+        "Animation",
+        "Fantasy"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/saba.webp"
+    },
+    "one-in-a-million": {
+      "tmdbId": 1596295,
+      "year": 2026,
+      "synopsis": "Filmed over 10 years, one girl's epic journey from Syria to Germany and back again. She and her family navigate war, exile, and heartbreak in a foreign land, illuminating the complexities of the refugee experience.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 8.5,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/one-in-a-million.webp"
+    },
+    "the-hotline": {
+      "tmdbId": 1627922,
+      "year": 2026,
+      "synopsis": "Portrait of an anonymous overdose hotline where people call before using, and volunteers stay on the line, racing against time, forging collective hope amid addiction.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 5.5,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/the-hotline.webp"
+    },
+    "listen": {
+      "tmdbId": 1703223,
+      "year": 2026,
+      "synopsis": "As his mother slips away into dementia, an Alaskan sound recordist listens for what remains.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/listen.webp"
+    },
+    "theyre-here": {
+      "tmdbId": 1736525,
+      "year": 2026,
+      "synopsis": "Edén Villa (pseudonym) narrates the horror of traveling to work while attempting to evade ICE in Minneapolis, Minnesota during \"Operation Metro Surge,\" when ICE agents seized thousands of immigrants from their homes and vehicles, and federal agents killed Renée Good and Alex Pretti.",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 7.2,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/theyre-here.webp"
+    },
+    "agnes": {
+      "tmdbId": 1623325,
+      "year": 2026,
+      "synopsis": "What happens when an ordinary trip to the supermarket turns into an unimaginable tragedy?",
+      "genres": [
+        "Drama"
+      ],
+      "rating": null,
+      "ratingSource": null,
+      "posterPath": "/media/posters/agnes.webp"
+    },
+    "coyotes": {
+      "tmdbId": 1516313,
+      "year": 2025,
+      "synopsis": "A Palestinian surgeon drives home after a long night shift, but little does she know that a commute through a desolate West Bank road will change her forever.",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 6.5,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/coyotes.webp"
+    },
+    "star-wars-the-mandalorian-and-grogu": {
+      "tmdbId": 1228710,
+      "year": 2026,
+      "synopsis": "The evil Empire has fallen, and Imperial warlords remain scattered throughout the galaxy. As the fledgling New Republic works to protect everything the Rebellion fought for, they have enlisted the help of legendary Mandalorian bounty hunter Din Djarin and his young apprentice Grogu.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "rating": 7.4,
+      "ratingSource": "tmdb",
+      "posterPath": "/media/posters/star-wars-the-mandalorian-and-grogu.webp"
     }
   },
   "persons": {

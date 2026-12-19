@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { formatMonthDay } from "../api.js";
+import { formatLongDate } from "../api.js";
 import { loadBallot } from "../ballot.js";
 import { AwardIcon } from "../awards.jsx";
 import { Marks } from "../components/Marks.jsx";
@@ -72,28 +72,69 @@ export function Home() {
 
   const films = useMemo(() => {
     if (!season) return [];
+    const selected = season.categories.find((item) => item.id === category);
     const rows = season.films.filter((film) => {
-      const inAward = award === "all" || film.tallies[award]?.nominations > 0;
+      const tally = film.tallies[award];
+      const inAward = award === "all"
+        || (tally?.nominations || 0) > 0
+        || (tally?.shortlists || 0) > 0;
       const inCategory = category === "all" || film.nominations.some((nomination) => nomination.categoryId === category);
       const seen = Boolean(watched[film.id]);
       const inWatch = watch === "all" || (watch === "seen" ? seen : !seen);
       return inAward && inCategory && inWatch;
     });
-    const countFor = (film) => (award === "all" ? film.totalNominations : film.tallies[award]?.nominations || 0);
+    const countFor = (film) => {
+      if (award === "all") {
+        if (selected?.shortlist) return film.tallies[selected.awardId]?.shortlists || 0;
+        return film.totalNominations;
+      }
+      const tally = film.tallies[award];
+      return tally?.nominations || tally?.shortlists || 0;
+    };
     rows.sort((a, b) => countFor(b) - countFor(a) || a.title.localeCompare(b.title));
     return rows;
   }, [season, award, category, watch, watched]);
 
+  const selectedCategory = season?.categories.find((item) => item.id === category);
+  const peopleView = selectedCategory?.isPicture === false;
+  const peopleById = useMemo(() => new Map((season?.people || []).map((person) => [person.id, person])), [season]);
+  const nominees = useMemo(() => {
+    if (!peopleView) return [];
+    const rows = [];
+    for (const film of films) {
+      for (const nomination of film.nominations) {
+        if (nomination.categoryId !== category) continue;
+        if (!nomination.people.length) {
+          rows.push({ key: film.id, film, person: null, nomination });
+          continue;
+        }
+        for (const person of nomination.people) {
+          const meta = peopleById.get(person.id);
+          rows.push({
+            key: `${film.id}-${person.id}`,
+            film,
+            person: { id: person.id, name: person.name, photoPath: meta?.photoPath || null },
+            nomination,
+          });
+        }
+      }
+    }
+    return rows;
+  }, [peopleView, films, category, peopleById]);
+  const listed = peopleView ? nominees : films;
+
   if (error) return <p className="empty">{error}</p>;
   if (!season) return <p className="empty">Loading the ballot…</p>;
 
-  const pageCount = Math.max(1, Math.ceil(films.length / PAGE_SIZE));
+  const pageCount = Math.max(1, Math.ceil(listed.length / PAGE_SIZE));
   const page = Number.isInteger(requestedPage) ? Math.min(Math.max(requestedPage, 1), pageCount) : 1;
   const offset = (page - 1) * PAGE_SIZE;
-  const visible = films.slice(offset, offset + PAGE_SIZE);
+  const visible = listed.slice(offset, offset + PAGE_SIZE);
+  const listQuery = params.toString();
+  const withList = (path) => (listQuery ? `${path}?${listQuery}` : path);
   const seenCount = films.filter((film) => watched[film.id]).length;
   const selectedAward = season.awards.find((item) => item.id === award);
-  const oscarsPending = selectedAward?.id === "oscars" && selectedAward.nominationsStatus === "upcoming" && films.length === 0;
+  const oscarsPending = selectedAward?.id === "oscars" && selectedAward.nominationsStatus === "upcoming";
   const categoryGroups = season.awards
     .filter((item) => award === "all" || item.id === award)
     .map((item) => ({
@@ -119,21 +160,15 @@ export function Home() {
             </Chip>
           ))}
         </div>
-        <label className="sort">
-          <span className="sr">Category</span>
-          <select value={category} onChange={(event) => updateParams({ category: event.target.value, page: 1 })}>
-            <option value="all">All categories</option>
-            {categoryGroups.map((group) => (
-              <optgroup key={group.award.id} label={`── ${group.award.name} ──`}>
-                {group.categories.map((entry) => (
-                  <option key={entry.id} value={entry.id}>
-                    {entry.name}
-                  </option>
-                ))}
-              </optgroup>
-            ))}
-          </select>
-        </label>
+        <CategoryPicker
+          value={category}
+          groups={categoryGroups}
+          selected={selectedCategory}
+          awardName={selectedCategory?.shortlist
+            ? `${season.awards.find((item) => item.id === selectedCategory.awardId)?.shortName} · Shortlist`
+            : season.awards.find((item) => item.id === selectedCategory?.awardId)?.shortName}
+          onChange={(next) => updateParams({ category: next, page: 1 })}
+        />
         <WatchFilter value={watch} onChange={chooseWatch} />
         <div className="view-toggle" role="group" aria-label="Layout">
           <IconButton label="Grid" pressed={view === "grid"} onClick={() => chooseView("grid")}>
@@ -154,22 +189,29 @@ export function Home() {
         </div>
       </div>
 
-      {oscarsPending ? (
-        <p className="empty">
-          Oscar nominations arrive {formatMonthDay(selectedAward.nominationsOn)}.
+      {oscarsPending && (
+        <p className="sort-note">
+          These are the Academy shortlists{selectedAward.shortlistsOn ? `, announced ${formatLongDate(selectedAward.shortlistsOn)}` : ""}. They are not nominations. Oscar nominations are announced 21 January 2027.
         </p>
-      ) : films.length === 0 ? (
+      )}
+      {listed.length === 0 ? (
         <p className="empty">Nothing matches these filters.</p>
       ) : (
         <>
           <p className="sort-note">
-            Sorted by number of nominations
-            {pageCount > 1 && ` · ${offset + 1}–${offset + visible.length} of ${films.length}`}
+            {peopleView ? "Nominees in this category" : oscarsPending ? "Sorted by number of shortlist places" : "Sorted by number of nominations"}
+            {pageCount > 1 && ` · ${offset + 1}–${offset + visible.length} of ${listed.length}`}
           </p>
-          {view === "grid" ? (
-            <FilmGrid films={visible} awards={season.awards} watched={watched} toggle={toggle} />
+          {peopleView ? (
+            view === "grid" ? (
+              <NomineeGrid rows={visible} watched={watched} toggle={toggle} href={withList} />
+            ) : (
+              <NomineeList rows={visible} watched={watched} toggle={toggle} href={withList} />
+            )
+          ) : view === "grid" ? (
+            <FilmGrid films={visible} awards={season.awards} watched={watched} toggle={toggle} href={withList} />
           ) : (
-            <FilmList films={visible} offset={offset} awards={season.awards} watched={watched} toggle={toggle} />
+            <FilmList films={visible} offset={offset} awards={season.awards} watched={watched} toggle={toggle} href={withList} />
           )}
           {pageCount > 1 && <Pager page={page} pageCount={pageCount} onChange={choosePage} />}
         </>
@@ -178,19 +220,19 @@ export function Home() {
   );
 }
 
-function FilmGrid({ films, awards, watched, toggle }) {
+function FilmGrid({ films, awards, watched, toggle, href }) {
   return (
     <div className="grid">
       {films.map((film) => (
         <article className="card" key={film.id}>
           <div className="card-visual">
-            <Link to={`/movie/${film.id}`} className="poster-link" aria-label={film.title}>
+            <Link to={href(`/movie/${film.id}`)} className="poster-link" aria-label={film.title}>
               <Poster src={film.posterPath} title={film.title} />
             </Link>
             <Marks tallies={film.tallies} awards={awards} />
           </div>
           <div className="card-meta">
-            <Link to={`/movie/${film.id}`} className="card-title">
+            <Link to={href(`/movie/${film.id}`)} className="card-title">
               {film.title}
             </Link>
             {film.year && <span className="year">{film.year}</span>}
@@ -202,16 +244,16 @@ function FilmGrid({ films, awards, watched, toggle }) {
   );
 }
 
-function FilmList({ films, offset, awards, watched, toggle }) {
+function FilmList({ films, offset, awards, watched, toggle, href }) {
   return (
     <ol className="list">
       {films.map((film, index) => (
         <li className="list-row" key={film.id}>
-          <Link to={`/movie/${film.id}`} className="poster-link" aria-label={film.title}>
+          <Link to={href(`/movie/${film.id}`)} className="poster-link" aria-label={film.title}>
             <Poster src={film.posterPath} title={film.title} className="thumb" />
           </Link>
           <div className="list-title">
-            <Link to={`/movie/${film.id}`}>
+            <Link to={href(`/movie/${film.id}`)}>
               <span className="rank">{offset + index + 1}.</span> {film.title}
             </Link>
             {film.year && <span className="year">{film.year}</span>}
@@ -221,6 +263,149 @@ function FilmList({ films, offset, awards, watched, toggle }) {
         </li>
       ))}
     </ol>
+  );
+}
+
+function NomineeGrid({ rows, watched, toggle, href }) {
+  return (
+    <div className="grid">
+      {rows.map((row) => (
+        <article className="card" key={row.key}>
+          <Link
+            to={href(row.person ? `/person/${row.person.id}` : `/movie/${row.film.id}`)}
+            className="poster-link"
+            aria-label={row.person ? row.person.name : row.film.title}
+          >
+            <Poster src={row.person ? row.person.photoPath : row.film.posterPath} title={row.person ? row.person.name : row.film.title} />
+          </Link>
+          <div className="card-meta">
+            {row.person ? (
+              <Link to={href(`/person/${row.person.id}`)} className="card-title">
+                {row.person.name}
+              </Link>
+            ) : (
+              <Link to={href(`/movie/${row.film.id}`)} className="card-title">
+                {row.film.title}
+              </Link>
+            )}
+            {row.nomination.isWinner && <span className="win-tag">Win</span>}
+            <SeenButton on={Boolean(watched[row.film.id])} onToggle={() => toggle(row.film.id)} />
+          </div>
+          <p className="nominee-film">
+            <Link to={href(`/movie/${row.film.id}`)}>{row.film.title}</Link>
+            {row.nomination.detail && <span> · {row.nomination.detail}</span>}
+          </p>
+        </article>
+      ))}
+    </div>
+  );
+}
+
+function NomineeList({ rows, watched, toggle, href }) {
+  return (
+    <ol className="list">
+      {rows.map((row) => (
+        <li className="list-row person-row" key={row.key}>
+          <Link
+            to={href(row.person ? `/person/${row.person.id}` : `/movie/${row.film.id}`)}
+            className="poster-link"
+            aria-label={row.person ? row.person.name : row.film.title}
+          >
+            <Poster
+              src={row.person ? row.person.photoPath : row.film.posterPath}
+              title={row.person ? row.person.name : row.film.title}
+              className="thumb"
+            />
+          </Link>
+          <div className="list-title">
+            {row.person ? (
+              <Link to={href(`/person/${row.person.id}`)}>{row.person.name}</Link>
+            ) : (
+              <Link to={href(`/movie/${row.film.id}`)}>{row.film.title}</Link>
+            )}
+            <p className="nominee-film">
+              <Link to={href(`/movie/${row.film.id}`)}>{row.film.title}</Link>
+              {row.nomination.detail && <span> · {row.nomination.detail}</span>}
+              {row.nomination.isWinner && <span className="win-tag">Win</span>}
+            </p>
+          </div>
+          <SeenButton on={Boolean(watched[row.film.id])} onToggle={() => toggle(row.film.id)} />
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+function CategoryPicker({ value, groups, selected, awardName, onChange }) {
+  const [open, setOpen] = useState(false);
+  const box = useRef(null);
+
+  useEffect(() => {
+    if (!open) return undefined;
+    function onKey(event) {
+      if (event.key === "Escape") setOpen(false);
+    }
+    function onPointer(event) {
+      if (box.current && !box.current.contains(event.target)) setOpen(false);
+    }
+    window.addEventListener("keydown", onKey);
+    window.addEventListener("pointerdown", onPointer);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("pointerdown", onPointer);
+    };
+  }, [open]);
+
+  return (
+    <div className="sort category-picker" ref={box}>
+      <button
+        type="button"
+        className="category-button"
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        aria-label={selected ? `${selected.name}, ${awardName}` : "All categories"}
+        onClick={() => setOpen((state) => !state)}
+      >
+        <span className="category-name">{selected ? selected.name : "All categories"}</span>
+        {selected && <span className="category-award">{awardName}</span>}
+      </button>
+      {open && (
+        <div className="category-menu" role="listbox" aria-label="Category">
+          <button
+            type="button"
+            role="option"
+            aria-selected={value === "all"}
+            className={value === "all" ? "category-option on" : "category-option"}
+            onClick={() => {
+              onChange("all");
+              setOpen(false);
+            }}
+          >
+            All categories
+          </button>
+          {groups.map((group) => (
+            <div key={group.award.id} className="category-group">
+              <p>{group.award.shortName}</p>
+              {group.categories.map((entry) => (
+                <button
+                  type="button"
+                  role="option"
+                  aria-selected={value === entry.id}
+                  className={value === entry.id ? "category-option on" : "category-option"}
+                  key={entry.id}
+                  onClick={() => {
+                    onChange(entry.id);
+                    setOpen(false);
+                  }}
+                >
+                  {entry.shortlist ? `${entry.name} · Shortlist` : entry.name}
+                </button>
+              ))}
+            </div>
+          ))}
+        </div>
+      )}
+    </div>
   );
 }
 

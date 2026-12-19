@@ -1,5 +1,5 @@
 function tallyOf(entity, awardId) {
-  return entity?.tallies?.[awardId] || { nominations: 0, wins: 0 };
+  return entity?.tallies?.[awardId] || { nominations: 0, wins: 0, shortlists: 0 };
 }
 
 function row(id, label, left, right, numeric = false, hint = "") {
@@ -76,6 +76,16 @@ function awardGroups(left, right) {
         right ? tallyOf(right, award.id).nominations : null,
         true,
       ),
+      ...(award.id === "oscars"
+        ? [row(
+          `${award.id}-shortlists`,
+          "Shortlists",
+          left ? tallyOf(left, award.id).shortlists || 0 : null,
+          right ? tallyOf(right, award.id).shortlists || 0 : null,
+          true,
+          "Oscar shortlist places are not nominations. Nominations are announced 21 January 2027.",
+        )]
+        : []),
       row(
         `${award.id}-wins`,
         "Wins",

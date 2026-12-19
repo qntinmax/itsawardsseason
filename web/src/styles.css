@@ -256,9 +256,70 @@ a:hover { color: var(--gold); }
 .popover-item:hover { background: rgba(230, 195, 106, 0.08); }
 .popover-item.on { color: var(--gold); }
 
-.sort select { max-width: 260px; }
-.sort optgroup { color: var(--gold); font-style: normal; }
-.sort option { color: var(--text); background: var(--bg); }
+.category-picker { position: relative; }
+.category-button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  min-width: 180px;
+  max-width: min(420px, 100%);
+  padding: 6px 36px 6px 14px;
+  text-align: left;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%23a39e94' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+      no-repeat right 14px center / 11px 8px,
+    var(--bg);
+  border: 1px solid var(--line);
+  cursor: pointer;
+}
+.category-button:focus { outline: none; border-color: var(--gold); }
+.category-name { font-size: 0.95rem; font-weight: 600; line-height: 1.25; }
+.category-award {
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+.category-menu {
+  position: absolute;
+  z-index: 6;
+  top: calc(100% + 8px);
+  left: 0;
+  width: min(420px, calc(100vw - 32px));
+  max-height: 360px;
+  overflow: auto;
+  padding: 6px;
+  background: #1a1e24;
+  border: 1px solid var(--line);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
+}
+.category-group p {
+  margin: 10px 8px 4px;
+  color: var(--gold);
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+.category-option {
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+.category-option:hover { background: rgba(230, 195, 106, 0.08); }
+.category-option.on { color: var(--gold); }
+.nominee-film {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+.nominee-film a { color: var(--muted); }
+.nominee-film a:hover { color: var(--gold); }
+.list-row.person-row { grid-template-columns: 48px minmax(0, 1fr) auto; }
+.list-title .nominee-film { margin-top: 2px; }
 
 .grid {
   display: grid;
@@ -813,4 +874,10 @@ footer p { margin: 0; }
   .list-row .list-title { grid-area: title; }
   .list-row .marks { grid-area: marks; }
   .list-row .seen { grid-area: seen; }
+  .list-row.person-row {
+    grid-template-columns: 48px minmax(0, 1fr) auto;
+    grid-template-areas:
+      "poster title title"
+      "poster seen seen";
+  }
 }

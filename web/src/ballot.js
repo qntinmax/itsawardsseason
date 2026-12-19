@@ -30,6 +30,7 @@ export async function loadMovie(slug) {
     category: nomination.category,
     isPicture: nomination.isPicture,
     isWinner: nomination.isWinner,
+    shortlist: Boolean(nomination.shortlist),
     detail: nomination.detail,
     people: nomination.people,
   }));
@@ -42,6 +43,12 @@ export async function loadPerson(slug) {
   const person = ballot.people.find((item) => item.id === slug);
   if (!person) missing();
   return { ...person, type: "person", awards: ballot.awards };
+}
+
+function shortlistPlaces(film) {
+  const count = Object.values(film.tallies || {}).reduce((sum, tally) => sum + (tally.shortlists || 0), 0);
+  if (!count) return countLabel(0, "nomination");
+  return `${count} shortlist ${count === 1 ? "place" : "places"}`;
 }
 
 export function searchBallot(ballot, query) {
@@ -63,7 +70,12 @@ export function searchBallot(ballot, query) {
       type: "movie",
       id: film.id,
       title: film.title,
-      subtitle: [film.year, countLabel(film.totalNominations, "nomination")].filter(Boolean).join(" · "),
+      subtitle: [
+        film.year,
+        film.totalNominations > 0
+          ? countLabel(film.totalNominations, "nomination")
+          : shortlistPlaces(film),
+      ].filter(Boolean).join(" · "),
       image: film.posterPath,
       nominations: film.totalNominations,
     }));

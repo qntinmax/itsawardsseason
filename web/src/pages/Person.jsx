@@ -1,13 +1,15 @@
 import { useEffect, useState } from "react";
-import { useParams } from "react-router-dom";
+import { useParams, useSearchParams } from "react-router-dom";
 import { publicPath } from "../api.js";
 import { loadPerson } from "../ballot.js";
 import { BackLink } from "../components/BackLink.jsx";
 import { CompareLink } from "../components/CompareLink.jsx";
-import { Occurrences, Totals } from "./Movie.jsx";
+import { listSearch, Occurrences, returnLabel, Totals } from "./Movie.jsx";
 
 export function Person() {
   const { slug } = useParams();
+  const [params] = useSearchParams();
+  const listQuery = listSearch(params);
   const [person, setPerson] = useState(null);
   const [error, setError] = useState("");
   const [photoFailed, setPhotoFailed] = useState(false);
@@ -36,7 +38,9 @@ export function Person() {
 
   return (
     <article>
-      <BackLink />
+      <BackLink to={listQuery ? `/?${listQuery}` : "/"}>
+        {returnLabel(params, person.occurrences, person.awards)}
+      </BackLink>
       <div className="entity">
         {person.photoPath && !photoFailed ? (
           <img
@@ -68,7 +72,7 @@ export function Person() {
           />
         </div>
       </div>
-      <Occurrences items={person.occurrences} mode="person" />
+      <Occurrences items={person.occurrences} mode="person" search={listQuery} />
     </article>
   );
 }

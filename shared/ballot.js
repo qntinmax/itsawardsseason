@@ -12,7 +12,7 @@ function remember(map, id, record, label) {
 }
 
 function emptyTally(awards) {
-  return Object.fromEntries(awards.map((award) => [award.id, { nominations: 0, wins: 0 }]));
+  return Object.fromEntries(awards.map((award) => [award.id, { nominations: 0, wins: 0, shortlists: 0 }]));
 }
 
 function totals(tallies) {
@@ -47,6 +47,7 @@ export function loadSeason(dataDir) {
         awardId: award.id,
         name: category.name,
         isPicture: Boolean(category.isPicture),
+        shortlist: Boolean(category.shortlist),
         sortOrder: categoryIndex,
       });
       for (const nomination of category.nominations || []) {
@@ -66,6 +67,7 @@ export function loadSeason(dataDir) {
           filmId,
           categoryId: category.id,
           isWinner: Boolean(nomination.winner),
+          shortlist: Boolean(category.shortlist),
           detail: nomination.detail?.trim() || null,
           people,
         });
@@ -84,6 +86,7 @@ export function buildBallot(dataDir) {
     shortName: award.shortName,
     edition: award.edition,
     nominationsOn: award.nominationsOn,
+    shortlistsOn: award.shortlistsOn || null,
     ceremonyOn: award.ceremonyOn,
     nominationsStatus: award.nominationsStatus,
   }));
@@ -106,14 +109,18 @@ export function buildBallot(dataDir) {
     const tallies = emptyTally(awards);
     const nominations = (nominationsByFilm.get(id) || []).map((nomination) => {
       const category = categoryById.get(nomination.categoryId);
-      tallies[category.awardId].nominations += 1;
-      if (nomination.isWinner) tallies[category.awardId].wins += 1;
+      if (nomination.shortlist) tallies[category.awardId].shortlists += 1;
+      else {
+        tallies[category.awardId].nominations += 1;
+        if (nomination.isWinner) tallies[category.awardId].wins += 1;
+      }
       return {
         awardId: category.awardId,
         categoryId: category.id,
         category: category.name,
         isPicture: category.isPicture,
         isWinner: nomination.isWinner,
+        shortlist: nomination.shortlist,
         detail: nomination.detail,
         people: nomination.people.map((personId) => {
           const person = personMeta.get(personId);
@@ -145,7 +152,8 @@ export function buildBallot(dataDir) {
       for (const nomination of film.nominations) {
         if (!nomination.people.some((item) => item.id === person.id)) continue;
         const award = awards.find((item) => item.id === nomination.awardId);
-        tallies[award.id].nominations += 1;
+        if (nomination.shortlist) tallies[award.id].shortlists += 1;
+        else tallies[award.id].nominations += 1;
         if (nomination.isWinner) tallies[award.id].wins += 1;
         occurrences.push({
           awardId: award.id,
@@ -169,6 +177,8 @@ export function buildBallot(dataDir) {
       id: category.id,
       awardId: category.awardId,
       name: category.name,
+      isPicture: category.isPicture,
+      shortlist: category.shortlist,
     })),
     films,
     people,
